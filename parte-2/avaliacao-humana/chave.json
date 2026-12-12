@@ -1,0 +1,274 @@
+[
+  {
+    "par": 1,
+    "imageId": 7,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Mushrooms are accused, etc. Mushrooms are trial members (people. Conventional?) and therefore must be executed.",
+    "generatedNote": "The image portrays a courtroom scene where anthropomorphic mushrooms stand as defendants, shackled with chains and ball-and-chain weights. A sign held by a pickle witness reads 'Electric Oven,' while text in the corner declares them 'Found guilty for perfect execution.' This visual metaphor utilizes a pun on the word 'execution,' linking the legal concept of sentencing to the culinary process of cooking. The mushrooms are humorously convicted for being cooked perfectly, promoting their quality and suitability for oven preparation."
+  },
+  {
+    "par": 2,
+    "imageId": 8,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Symbol: the switch. Coffee cup is electric switch. Caffeine turns on people",
+    "generatedNote": "The image juxtaposes 'min.' and 'max.' around a single espresso cup. The visual metaphor suggests that while the volume of coffee is minimal (a small espresso), its effect or energy impact is maximum. This communicates the brand's promise of high potency from a small serving."
+  },
+  {
+    "par": 3,
+    "imageId": 17,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Cucumber is graph bar. Percentages are cucumber slices. Conventional: more is bigger",
+    "generatedNote": "The infographic uses a phallic cucumber to represent male dominance and chauvinism within creative festivals. Survey data from men reveals that 42% cite 'Male chauvinism' as the reason for the lack of female panel members, a statistic visually linked to the main body of the vegetable. The segmented nature of the cucumber complements the finding that 'It's always the same ones who get a piece of the cake,' suggesting men monopolize opportunities. The crude visual metaphor serves to highlight the aggressive and exclusionary nature of male bias in these professional spaces."
+  },
+  {
+    "par": 4,
+    "imageId": 6,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Car seat is huge car seat. Mercedes driver's cabin is huge cabin. Good is big (conventional)",
+    "generatedNote": "The image depicts a driver reclining on a seat converted into a lounge area, illustrating the 'SoloStar Concept.' The visual metaphor transforms the utilitarian truck cabin into a comfortable retreat or hotel room. This emphasizes that the vehicle prioritizes driver well-being and rest during long hauls, positioning the Actros not just as a transport tool but as a supportive living space for the driver."
+  },
+  {
+    "par": 5,
+    "imageId": 24,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Blood cells is cars. Volkswagen are additional blood cells (make heart pump faster), makes you excited.",
+    "generatedNote": "The image depicts red Volkswagen Beetles navigating alongside red blood cells within a vein, visually merging automotive engineering with biological vitality. This metaphor suggests that driving the New Beetle triggers an intense physiological response—specifically, an accelerated heart rate—implying that the car evokes excitement, passion, and a 'pumping' thrill for the driver."
+  },
+  {
+    "par": 6,
+    "imageId": 12,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Symbol: painting trip to the moon with rocket in the moon's eye. Bottle is rocket. Italiana drink is a trip to the moon, mysterious and beautiful.",
+    "generatedNote": "The image depicts champagne bubbles forming a celestial trail from a woman towards a personified moon, visually linking the effervescence of Italiana wine to a cosmic adventure. This metaphor suggests that enjoying the sparkling wine transforms the night into an enchanting journey or escape, elevating a simple evening into a magical, otherworldly experience."
+  },
+  {
+    "par": 7,
+    "imageId": 21,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Black Samantha is bra hue. Customized hue is personal intimate object. Audi can customize the color that you want, for your car.",
+    "generatedNote": "The image juxtaposes a black lace bra with a color swatch labeled 'Black Samantha.' This visual metaphor equates the specific, exclusive shade of black paint available for Audi vehicles with the intimate, personalized nature of lingerie. It suggests that finding the perfect car color is a unique, tailored experience akin to selecting personal undergarments, emphasizing exclusivity and individuality in customization."
+  },
+  {
+    "par": 8,
+    "imageId": 5,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Weapons are family members in a family tree. Violence is a transferrable trait inherited from violence.",
+    "generatedNote": "The image employs a family tree diagram to visualize firearms, illustrating the concept that violence reproduces itself. Starting with simple pistols at the apex, the branches expand into increasingly complex weaponry, symbolizing how the use of guns begets more violence and harm over time. This visual metaphor reinforces the campaign's central message that 'violence breeds violence,' urging viewers to control firearms to interrupt this generative cycle of conflict."
+  },
+  {
+    "par": 9,
+    "imageId": 23,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Guard rail is men standing on the road side. Audi lane assist is human physical protection.",
+    "generatedNote": "The visual metaphor depicts silhouettes of people holding hands to create a continuous line along the road, serving as a visual representation of lane markings. This imagery illustrates the 'active lane assist' technology, which functions as an invisible guide keeping the vehicle on course. The text 'You'll never drive alone' connects this human connection to the car's support system, implying that the technology prevents drivers from getting lost or distracted ('taking you out of lane'), ensuring a safe and guided journey."
+  },
+  {
+    "par": 10,
+    "imageId": 24,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Blood cells is cars. Volkswagen are additional blood cells (make heart pump faster), makes you excited.",
+    "generatedNote": "The advertisement uses a visual metaphor equating Volkswagen New Beetles with red blood cells flowing through an artery. By placing the cars inside the circulatory system, the ad suggests that driving the vehicle triggers a physiological response similar to excitement or stress—specifically, a faster heart rate. The unifying red color links the car to vitality and passion, implying the Beetle is an energetic force that integrates seamlessly into the consumer's life."
+  },
+  {
+    "par": 11,
+    "imageId": 19,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Wave is coffee beans. The Great Wave off Kanagawa (painting with a lot of white) is coffee (black).",
+    "generatedNote": "The image depicts a towering wave sculpted from roasted coffee beans, with white foam-like textures representing milk cresting the top. This visual metaphor translates the ingredients of a coffee drink into a powerful natural element, suggesting abundance and strength. The accompanying text 'LESS MILK MORE COFFEE' clarifies the brand's message for their Flat White, promoting a bold flavor profile that prioritizes the rich taste of the bean over excessive dairy, appealing to consumers seeking a stronger, more robust coffee experience."
+  },
+  {
+    "par": 12,
+    "imageId": 5,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Weapons are family members in a family tree. Violence is a transferrable trait inherited from violence.",
+    "generatedNote": "The image displays a family tree structure composed entirely of firearms, branching from simple handguns at the apex to a multitude of rifles and assault weapons at the base. This visual metaphor illustrates the concept 'Violence breeds violence,' suggesting that the use of one weapon inevitably leads to the proliferation of more weapons and further conflict. The pyramid shape emphasizes the exponential growth of gun ownership and violence stemming from initial acts, serving as a stark warning about the cycle of aggression and advocating for firearm control."
+  },
+  {
+    "par": 13,
+    "imageId": 1,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Headphones are boobs and wire takes the shape of the female body. The sound produced by these headphones is sexy as the features of a female body.",
+    "generatedNote": "The image employs a visual metaphor where the AIAIAI headphones are stylized to resemble a female bust. The circular ear cups mimic breasts, while the connecting wires curve downwards to suggest the contours of a torso or under-bust line. This anthropomorphic and sexualized representation directly reinforces the accompanying slogan, 'MAKING SOUND SEXY.' By associating the listening device with feminine curves and allure, the advertisement suggests an intimate, seductive audio experience that transcends mere utility, positioning the product as desirable and alluring."
+  },
+  {
+    "par": 14,
+    "imageId": 14,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Mouse (polisemic). Mouse is mouse. Computer mouse is not a real mouse. Beer Kalnapilis is for the real deal",
+    "generatedNote": "The visual metaphor contrasts a computer mouse trapped inside a glass carafe with the slogan 'We're for the real thing.' The mouse represents digital interaction or virtual experiences, while the glass vessel and beer bottle represent physical reality. By placing the digital tool inside the product container, the ad suggests that while technology exists, the brand prioritizes tangible, authentic enjoyment."
+  },
+  {
+    "par": 15,
+    "imageId": 10,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "The car is a bullet that comes out of the head while he drinks. Driving kills, if you drink.",
+    "generatedNote": "The image depicts a man drinking from a bottle while particles explode from his head to form a car driving away. This metaphor suggests that alcohol consumption literally transforms a person into a driver. The disintegration of the head symbolizes the loss of control and cognitive function associated with intoxication. It warns that drinking leads inevitably to dangerous driving behavior, implying the individual becomes the vehicle itself."
+  },
+  {
+    "par": 16,
+    "imageId": 3,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Car interiors are theater seating plans. Audi car interior is a place where one can enjoy music in high quality of sound. Audi sound system is as good as the sound system of a theater. SYMBOL: the theater seating plan",
+    "generatedNote": "The image maps the car's interior speaker layout onto a theater seating plan, visually transforming the vehicle cabin into a grand concert hall. This metaphor suggests that the Bang & Olufsen sound system provides an immersive, symphonic audio experience, elevating the drive to a personal orchestra performance."
+  },
+  {
+    "par": 17,
+    "imageId": 2,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Cigarette tip is maze. Smoking is a difficult situation to escape. (Conventional metaphor: states of mind are physical locations; obstacles are physical barriers)",
+    "generatedNote": "The advertisement visualizes a cigarette cut open to reveal its tobacco filling arranged as a complex maze. Tiny human figures are depicted navigating this labyrinth, symbolizing how smoking traps individuals in a confusing and inescapable cycle of addiction. The text 'THERE IS A WAY OUT' serves as the solution, positioning Champix as the guide that helps smokers find their escape from this metaphorical trap."
+  },
+  {
+    "par": 18,
+    "imageId": 3,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Car interiors are theater seating plans. Audi car interior is a place where one can enjoy music in high quality of sound. Audi sound system is as good as the sound system of a theater. SYMBOL: the theater seating plan",
+    "generatedNote": "The image employs a top-down schematic of a car interior to visualize a 14-speaker sound system as an orchestra. By arranging the speakers in curved rows that mimic concert hall seating, the advertisement metaphorically equates the audio output with a symphonic performance. This visual strategy suggests a complex, harmonious, and high-fidelity listening experience, positioning the Bang & Olufsen system not just as electronics, but as a sophisticated musical ensemble within the vehicle."
+  },
+  {
+    "par": 19,
+    "imageId": 23,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Guard rail is men standing on the road side. Audi lane assist is human physical protection.",
+    "generatedNote": "The advertisement features silhouettes of men in suits holding hands to form a continuous line, visually representing the road's lane markings. This metaphor personifies the 'active lane assist' technology as a supportive presence that physically guides the vehicle, preventing it from straying off course. The tagline 'You'll never drive alone' aligns with this visual, emphasizing that the car's advanced safety systems provide constant companionship and protection during the journey."
+  },
+  {
+    "par": 20,
+    "imageId": 17,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Cucumber is graph bar. Percentages are cucumber slices. Conventional: more is bigger",
+    "generatedNote": "The image uses a sliced cucumber, a phallic symbol representing male anatomy, to visualize survey responses from men regarding the lack of female panel members at festivals. The largest segment (42%) is labeled 'Male chauvinism,' while smaller segments list other excuses like 'positive discrimination' or 'talent.' This visual metaphor critiques the patriarchal mindset underlying these responses, suggesting that male chauvinism is the primary driver for excluding women, effectively dissecting these justifications through a sexually charged object."
+  },
+  {
+    "par": 21,
+    "imageId": 18,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Expression: give a hand. Fork is hand. Giving a hand (expression) is helping provide food.",
+    "generatedNote": "The image features a silver fork where one tine is bent upwards, resembling a human hand reaching out. This visual metaphor connects the utensil for eating with the desperate plea for food. It symbolizes children starving and reaching out for help or nourishment, directly supporting the text about hunger killing millions of children annually. The design transforms a dining tool into a symbol of human need and urgency."
+  },
+  {
+    "par": 22,
+    "imageId": 22,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Breaking signs are soccer players. Audi is passion.",
+    "generatedNote": "The visual metaphor equates the dynamic movement of cars with the action of football players. Tire tracks from vehicles form the silhouettes of athletes on the pitch, suggesting that the 'passion' associated with the brand is as impactful and energetic as the sport itself. It implies that Audi leaves a lasting mark wherever it goes, mirroring the intensity of the match."
+  },
+  {
+    "par": 23,
+    "imageId": 21,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Black Samantha is bra hue. Customized hue is personal intimate object. Audi can customize the color that you want, for your car.",
+    "generatedNote": "This advertisement uses a black lace bra to metaphorically represent an exclusive Audi paint color named 'Black Samantha'. By juxtaposing intimate fashion with automotive branding, the ad suggests that car customization offers a level of precision and exclusivity comparable to high-end lingerie. It implies that finding the perfect car color is as intimate and personal as choosing a specific shade for clothing, bridging the gap between automotive engineering and aesthetic expression."
+  },
+  {
+    "par": 24,
+    "imageId": 16,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Clementine is organ donor (person). Conventional: foods are people (personification). Clementine is good. Hortifruti takes only good fruit.",
+    "generatedNote": "The image features an anthropomorphic fruit character, resembling a pumpkin or orange with legs and shoes, standing next to an arrow labeled 'ORGAN DONATION'. Above the text is a halo and the slogan 'Only the good ones get in.' The visual metaphor connects moral virtue (indicated by the halo) with the act of organ donation. By using a friendly fruit mascot, the ad makes the concept approachable, suggesting that donating organs is a 'good' deed that aligns with being a 'good one' worthy of entry into heaven or positive standing."
+  },
+  {
+    "par": 25,
+    "imageId": 13,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Radio is begger. Radio is poor and useless. People are machines.",
+    "generatedNote": "The image depicts an obsolete radio on a sidewalk with a sign reading 'Will work for batteries,' mimicking a homeless person asking for scraps. This visual metaphor signifies that traditional radio is being replaced by modern technology. The accompanying text reinforces this theme of obsolescence, stating that hard work is replaced by computer programs, before announcing the new Radiocentras smartphone app as the digital successor to the old radio format."
+  },
+  {
+    "par": 26,
+    "imageId": 9,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Horse is woodpecker. Black&Decker driller is combinable and provides different possibilities as a horse+woodpecker.",
+    "generatedNote": "The image features a surreal chimera—a horse body fused with a woodpecker head—rearing in a field. This visual metaphor parallels Black & Decker's \"Matrix\" tool system, which uses interchangeable attachments to transform a drill's function. Just as the creature combines disparate parts into a new form, the product allows users to swap tools for different tasks like drilling or sawing. The surreal hybridization illustrates the brand's message of limitless potential and adaptability, encouraging consumers to \"imagine the possibilities\" by reconfiguring their toolset."
+  },
+  {
+    "par": 27,
+    "imageId": 1,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Headphones are boobs and wire takes the shape of the female body. The sound produced by these headphones is sexy as the features of a female body.",
+    "generatedNote": "The image displays AIAIAI headphones where the ear pads are stylized as breasts, with purple cords hanging down. This visual metaphor directly interprets the brand slogan 'Making sound sexy,' using provocative anatomy to represent the audio device's form and intended appeal. It transforms a functional object into a sexualized symbol to align with the marketing message."
+  },
+  {
+    "par": 28,
+    "imageId": 4,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Cooking spoons and spatulas are car pedals. Audi car is a tool that provides taste to food.",
+    "generatedNote": "The image features hanging kitchen spatulas, visually representing the act of 'serving.' This metaphor aligns with the text 'Helping serve up Taste of New Zealand,' positioning Audi as a supportive partner in culinary experiences. The visual implies that the brand is actively involved in presenting local flavors and supporting events, bridging automotive engineering with the hospitality sector through sponsorship."
+  },
+  {
+    "par": 29,
+    "imageId": 19,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Wave is coffee beans. The Great Wave off Kanagawa (painting with a lot of white) is coffee (black).",
+    "generatedNote": "This advertisement reimagines Hokusai's 'The Great Wave off Kanagawa,' replacing the ocean with a massive surge of coffee beans. The white foam caps mimic the traditional wave's crest, representing the milk component, while the dark brown body signifies the coffee. The text 'Less Milk More Coffee' reinforces this visual metaphor, positioning the Flat White as an intense, robust beverage where the coffee flavor dominates over the dairy, creating a bold and memorable brand identity for Coffee Inn."
+  },
+  {
+    "par": 30,
+    "imageId": 15,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Spray is sea. Poett spray is blue sea (fresh)",
+    "generatedNote": "The spray creates a blue streak on the sand that mimics the ocean's edge. This visual metaphor suggests the 'Poett Mar Azul' product brings the cool, refreshing sensation of the sea directly to the user, linking the fragrance or cooling effect to the experience of being by the water."
+  },
+  {
+    "par": 31,
+    "imageId": 22,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Breaking signs are soccer players. Audi is passion.",
+    "generatedNote": "The sketchy lines depict the dynamic energy and impact of the El Clásico match. The Audi cars are integrated into this motion, symbolizing how the brand is central to the event's intensity. This visual metaphor connects the 'mark' left by passion on the pitch with Audi's performance and sponsorship role in this high-stakes football encounter."
+  },
+  {
+    "par": 32,
+    "imageId": 4,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Cooking spoons and spatulas are car pedals. Audi car is a tool that provides taste to food.",
+    "generatedNote": "The image employs kitchen spatulas as a visual metaphor for service and presentation. By displaying tools used to 'serve up' food, the advertisement suggests that Audi is actively contributing to showcasing the 'Taste of New Zealand.' The sleek, metallic appearance of the utensils aligns with Audi's brand identity of precision and technology ('Vorsprung durch Technik'), implying a high-quality partnership where the automotive brand enhances the local culinary experience."
+  },
+  {
+    "par": 33,
+    "imageId": 2,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768,
+    "humanNote": "Cigarette tip is maze. Smoking is a difficult situation to escape. (Conventional metaphor: states of mind are physical locations; obstacles are physical barriers)",
+    "generatedNote": "The image depicts a cross-section of a cigarette where the tobacco core forms a complex spiral maze with tiny figures navigating its paths. This visual metaphor represents the confusing and trapping nature of addiction, likening the struggle to quit smoking to getting lost in a labyrinth. The text 'There is a way out' suggests that Champix acts as the guide or solution, helping individuals find their path to freedom from nicotine dependence and successfully quit smoking."
+  },
+  {
+    "par": 34,
+    "imageId": 18,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192,
+    "humanNote": "Expression: give a hand. Fork is hand. Giving a hand (expression) is helping provide food.",
+    "generatedNote": "The image displays a silver fork, a tool for eating. The text highlights World Food Day and the statistic that hunger kills children. The visual metaphor equates the fork with nourishment, suggesting that donations function as sustenance for starving children. By linking 'Your donation nourishes' to the image of a fork, the advertisement transforms the act of giving into the act of feeding, symbolizing life-saving support."
+  }
+]

@@ -1,0 +1,506 @@
+[
+  {
+    "status": "success",
+    "imageId": 1,
+    "generatedNote": "The image displays AIAIAI headphones where the ear pads are stylized as breasts, with purple cords hanging down. This visual metaphor directly interprets the brand slogan 'Making sound sexy,' using provocative anatomy to represent the audio device's form and intended appeal. It transforms a functional object into a sexualized symbol to align with the marketing message.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 2,
+    "generatedNote": "The image depicts a cross-section of a cigarette where the tobacco core forms a complex spiral maze with tiny figures navigating its paths. This visual metaphor represents the confusing and trapping nature of addiction, likening the struggle to quit smoking to getting lost in a labyrinth. The text 'There is a way out' suggests that Champix acts as the guide or solution, helping individuals find their path to freedom from nicotine dependence and successfully quit smoking.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 3,
+    "generatedNote": "The image maps the car's interior speaker layout onto a theater seating plan, visually transforming the vehicle cabin into a grand concert hall. This metaphor suggests that the Bang & Olufsen sound system provides an immersive, symphonic audio experience, elevating the drive to a personal orchestra performance.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 4,
+    "generatedNote": "The image features hanging kitchen spatulas, visually representing the act of 'serving.' This metaphor aligns with the text 'Helping serve up Taste of New Zealand,' positioning Audi as a supportive partner in culinary experiences. The visual implies that the brand is actively involved in presenting local flavors and supporting events, bridging automotive engineering with the hospitality sector through sponsorship.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 5,
+    "generatedNote": "The image displays a family tree structure composed entirely of firearms, branching from simple handguns at the apex to a multitude of rifles and assault weapons at the base. This visual metaphor illustrates the concept 'Violence breeds violence,' suggesting that the use of one weapon inevitably leads to the proliferation of more weapons and further conflict. The pyramid shape emphasizes the exponential growth of gun ownership and violence stemming from initial acts, serving as a stark warning about the cycle of aggression and advocating for firearm control.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 1,
+    "generatedNote": "The image employs a visual metaphor where the AIAIAI headphones are stylized to resemble a female bust. The circular ear cups mimic breasts, while the connecting wires curve downwards to suggest the contours of a torso or under-bust line. This anthropomorphic and sexualized representation directly reinforces the accompanying slogan, 'MAKING SOUND SEXY.' By associating the listening device with feminine curves and allure, the advertisement suggests an intimate, seductive audio experience that transcends mere utility, positioning the product as desirable and alluring.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 2,
+    "generatedNote": "The advertisement visualizes a cigarette cut open to reveal its tobacco filling arranged as a complex maze. Tiny human figures are depicted navigating this labyrinth, symbolizing how smoking traps individuals in a confusing and inescapable cycle of addiction. The text 'THERE IS A WAY OUT' serves as the solution, positioning Champix as the guide that helps smokers find their escape from this metaphorical trap.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 3,
+    "generatedNote": "The image employs a top-down schematic of a car interior to visualize a 14-speaker sound system as an orchestra. By arranging the speakers in curved rows that mimic concert hall seating, the advertisement metaphorically equates the audio output with a symphonic performance. This visual strategy suggests a complex, harmonious, and high-fidelity listening experience, positioning the Bang & Olufsen system not just as electronics, but as a sophisticated musical ensemble within the vehicle.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 4,
+    "generatedNote": "The image employs kitchen spatulas as a visual metaphor for service and presentation. By displaying tools used to 'serve up' food, the advertisement suggests that Audi is actively contributing to showcasing the 'Taste of New Zealand.' The sleek, metallic appearance of the utensils aligns with Audi's brand identity of precision and technology ('Vorsprung durch Technik'), implying a high-quality partnership where the automotive brand enhances the local culinary experience.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 5,
+    "generatedNote": "The image employs a family tree diagram to visualize firearms, illustrating the concept that violence reproduces itself. Starting with simple pistols at the apex, the branches expand into increasingly complex weaponry, symbolizing how the use of guns begets more violence and harm over time. This visual metaphor reinforces the campaign's central message that 'violence breeds violence,' urging viewers to control firearms to interrupt this generative cycle of conflict.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 6,
+    "generatedNote": "The image depicts a driver reclining on a seat converted into a lounge area, illustrating the 'SoloStar Concept.' The visual metaphor transforms the utilitarian truck cabin into a comfortable retreat or hotel room. This emphasizes that the vehicle prioritizes driver well-being and rest during long hauls, positioning the Actros not just as a transport tool but as a supportive living space for the driver.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 7,
+    "generatedNote": "The image portrays a courtroom scene where anthropomorphic mushrooms stand as defendants, shackled with chains and ball-and-chain weights. A sign held by a pickle witness reads 'Electric Oven,' while text in the corner declares them 'Found guilty for perfect execution.' This visual metaphor utilizes a pun on the word 'execution,' linking the legal concept of sentencing to the culinary process of cooking. The mushrooms are humorously convicted for being cooked perfectly, promoting their quality and suitability for oven preparation.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 8,
+    "generatedNote": "The image juxtaposes 'min.' and 'max.' around a single espresso cup. The visual metaphor suggests that while the volume of coffee is minimal (a small espresso), its effect or energy impact is maximum. This communicates the brand's promise of high potency from a small serving.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 9,
+    "generatedNote": "The image features a surreal chimera—a horse body fused with a woodpecker head—rearing in a field. This visual metaphor parallels Black & Decker's \"Matrix\" tool system, which uses interchangeable attachments to transform a drill's function. Just as the creature combines disparate parts into a new form, the product allows users to swap tools for different tasks like drilling or sawing. The surreal hybridization illustrates the brand's message of limitless potential and adaptability, encouraging consumers to \"imagine the possibilities\" by reconfiguring their toolset.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 10,
+    "generatedNote": "The image depicts a man drinking from a bottle while particles explode from his head to form a car driving away. This metaphor suggests that alcohol consumption literally transforms a person into a driver. The disintegration of the head symbolizes the loss of control and cognitive function associated with intoxication. It warns that drinking leads inevitably to dangerous driving behavior, implying the individual becomes the vehicle itself.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 11,
+    "generatedNote": "The spoon dipping into the coffee foam visually represents the integration of a new ingredient or flavor profile. This metaphor suggests that the product (Karaliski box below) enhances the standard coffee experience, creating a richer, more complex taste. It implies an active improvement to the daily ritual, inviting the viewer to 'stir' in this innovation for a superior result.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 12,
+    "generatedNote": "The image depicts champagne bubbles forming a celestial trail from a woman towards a personified moon, visually linking the effervescence of Italiana wine to a cosmic adventure. This metaphor suggests that enjoying the sparkling wine transforms the night into an enchanting journey or escape, elevating a simple evening into a magical, otherworldly experience.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 13,
+    "generatedNote": "The image depicts an obsolete radio on a sidewalk with a sign reading 'Will work for batteries,' mimicking a homeless person asking for scraps. This visual metaphor signifies that traditional radio is being replaced by modern technology. The accompanying text reinforces this theme of obsolescence, stating that hard work is replaced by computer programs, before announcing the new Radiocentras smartphone app as the digital successor to the old radio format.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 14,
+    "generatedNote": "The visual metaphor contrasts a computer mouse trapped inside a glass carafe with the slogan 'We're for the real thing.' The mouse represents digital interaction or virtual experiences, while the glass vessel and beer bottle represent physical reality. By placing the digital tool inside the product container, the ad suggests that while technology exists, the brand prioritizes tangible, authentic enjoyment.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 15,
+    "generatedNote": "The spray creates a blue streak on the sand that mimics the ocean's edge. This visual metaphor suggests the 'Poett Mar Azul' product brings the cool, refreshing sensation of the sea directly to the user, linking the fragrance or cooling effect to the experience of being by the water.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 16,
+    "generatedNote": "The image features an anthropomorphic fruit character, resembling a pumpkin or orange with legs and shoes, standing next to an arrow labeled 'ORGAN DONATION'. Above the text is a halo and the slogan 'Only the good ones get in.' The visual metaphor connects moral virtue (indicated by the halo) with the act of organ donation. By using a friendly fruit mascot, the ad makes the concept approachable, suggesting that donating organs is a 'good' deed that aligns with being a 'good one' worthy of entry into heaven or positive standing.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 17,
+    "generatedNote": "The image uses a sliced cucumber, a phallic symbol representing male anatomy, to visualize survey responses from men regarding the lack of female panel members at festivals. The largest segment (42%) is labeled 'Male chauvinism,' while smaller segments list other excuses like 'positive discrimination' or 'talent.' This visual metaphor critiques the patriarchal mindset underlying these responses, suggesting that male chauvinism is the primary driver for excluding women, effectively dissecting these justifications through a sexually charged object.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 18,
+    "generatedNote": "The image features a silver fork where one tine is bent upwards, resembling a human hand reaching out. This visual metaphor connects the utensil for eating with the desperate plea for food. It symbolizes children starving and reaching out for help or nourishment, directly supporting the text about hunger killing millions of children annually. The design transforms a dining tool into a symbol of human need and urgency.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 19,
+    "generatedNote": "The image depicts a towering wave sculpted from roasted coffee beans, with white foam-like textures representing milk cresting the top. This visual metaphor translates the ingredients of a coffee drink into a powerful natural element, suggesting abundance and strength. The accompanying text 'LESS MILK MORE COFFEE' clarifies the brand's message for their Flat White, promoting a bold flavor profile that prioritizes the rich taste of the bean over excessive dairy, appealing to consumers seeking a stronger, more robust coffee experience.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 20,
+    "generatedNote": "This advertisement uses a visual metaphor of a bookshelf filled with encyclopedias to represent the complexity and variety of ingredients within a McDonald's sandwich. By stacking spines labeled 'Breads & Co.', 'The Encyclopedia of Salad', 'Tomato', 'Cheese', 'Meat', and 'Bread', the ad implies that the burger is composed of distinct, expert-level components worthy of their own reference books. The tagline 'A sandwich for experts' confirms this positioning, suggesting sophistication and culinary depth beyond a typical fast-food item.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 21,
+    "generatedNote": "The image juxtaposes a black lace bra with a color swatch labeled 'Black Samantha.' This visual metaphor equates the specific, exclusive shade of black paint available for Audi vehicles with the intimate, personalized nature of lingerie. It suggests that finding the perfect car color is a unique, tailored experience akin to selecting personal undergarments, emphasizing exclusivity and individuality in customization.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 22,
+    "generatedNote": "The sketchy lines depict the dynamic energy and impact of the El Clásico match. The Audi cars are integrated into this motion, symbolizing how the brand is central to the event's intensity. This visual metaphor connects the 'mark' left by passion on the pitch with Audi's performance and sponsorship role in this high-stakes football encounter.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 23,
+    "generatedNote": "The advertisement features silhouettes of men in suits holding hands to form a continuous line, visually representing the road's lane markings. This metaphor personifies the 'active lane assist' technology as a supportive presence that physically guides the vehicle, preventing it from straying off course. The tagline 'You'll never drive alone' aligns with this visual, emphasizing that the car's advanced safety systems provide constant companionship and protection during the journey.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 24,
+    "generatedNote": "The image depicts red Volkswagen Beetles navigating alongside red blood cells within a vein, visually merging automotive engineering with biological vitality. This metaphor suggests that driving the New Beetle triggers an intense physiological response—specifically, an accelerated heart rate—implying that the car evokes excitement, passion, and a 'pumping' thrill for the driver.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 25,
+    "generatedNote": "The advertisement uses a visual pun linking the golden-brown color of french fries to a human 'tan'. The text 'Now give your fries the perfect tan' plays on the double meaning of 'tan' as both a skin tone and a cooking color. By associating the Black & Decker Deep Fryer with this outcome, the ad humorously suggests that using their appliance will cook potatoes to an ideal golden-brown crispness, effectively framing food preparation as achieving a suntan.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 26,
+    "generatedNote": "The image juxtaposes a handgun pointing at a human silhouette with a bullet in flight against a black background. This visual metaphor equates verbal argumentation with physical weaponry. By placing the gun directly opposite a person, it suggests conflict can be directed at individuals. However, the text 'Debate will always be the stronger weapon' reframes the gun as a foil to discourse. The ad for GSoA argues that peaceful dialogue is a more potent and effective force than military might or violence.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 27,
+    "generatedNote": "The word 'Cocaine' is constructed from roller coaster tracks, symbolizing the initial thrill and excitement associated with drug use. A train car near the end suggests a crash or derailment, visually representing the dangerous consequences and potential destruction that follow the initial 'fun,' aligning with the warning text about where the experience could end.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 28,
+    "generatedNote": "The image depicts a bathroom sink overflowing with water deep enough for people to swim, illustrating the absurdity and scale of water wastage caused by dripping taps or running water. This visual exaggeration emphasizes that small leaks accumulate into significant loss, making water unavailable for essential uses.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 29,
+    "generatedNote": "The image depicts a figure constructed entirely of matches engulfed in flames, representing severe skin irritation or burning sensations. A tube of Fenistil gel transforms into a cool, white figure that extinguishes the fire. This visual metaphor illustrates the product's ability to instantly soothe and calm irritated skin, effectively putting out the 'fire' of pain and itching.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 30,
+    "generatedNote": "The image depicts a shopping cart converted into a cage holding emaciated figures, creating a powerful metaphor that equates consumer purchases with human exploitation. By visualizing workers trapped inside the mechanism of commerce, it highlights the hidden human cost behind products and challenges viewers to consider ethical labor practices when buying.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 6,
+    "generatedNote": "The visual metaphor equates the truck seat to a comfortable bed, suggesting that the vehicle provides a sanctuary for the driver. The relaxed posture of the man lying down implies that the 'SoloStar Concept' offers exceptional space and ergonomics, transforming the tedium of long-haul driving into a restful, domestic-like experience rather than a purely industrial task.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 7,
+    "generatedNote": "Failed after 3 attempts: \"This image employs a courtroom metaphor to create a pun on the word 'execution.' The Fridrih Mushrooms are depicted as defendants found guilty of 'perfect execution,' which humoro",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 8,
+    "generatedNote": "The image frames a cup of coffee between the words 'min.' and 'max.', creating a visual metaphor for intensity and spectrum. This suggests that Black & Blaze coffee delivers the full range of flavor and energy, representing the peak experience ('max.') emerging from its dark origins ('min./black'). The stark contrast emphasizes the brand name: 'Black' as the void surrounding the cup and 'Blaze' as the fiery, intense beverage within, implying a product that is both grounded and powerful.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 9,
+    "generatedNote": "The image depicts a surreal hybrid creature, merging the muscular body of a rearing horse with the head of a woodpecker. This visual metaphor symbolizes the versatility and power of the Black & Decker Matrix tool system. By combining the raw strength of the horse with the precision of the woodpecker, the ad suggests that the tools offer high-performance power paired with interchangeable attachments for diverse tasks. The dramatic pose implies capability, while the text 'Imagine the possibilities' reinforces the concept of limitless combinations.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 10,
+    "generatedNote": "The image depicts a man drinking from a bottle against a black background. As he drinks, his head dissolves into particles that coalesce into a car driving away in the distance. This visual metaphor illustrates the transformation of a human being into a vehicle upon consuming alcohol. It symbolizes the loss of control and the dangerous state of becoming a 'drunk driver,' emphasizing the severe consequences of impaired judgment while operating a motor vehicle.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 11,
+    "generatedNote": "The image depicts a spoonful of ice cream being dipped into a cup of black coffee, creating ripples on the surface. This visual metaphor juxtaposes the cold, creamy texture of the dessert with the hot, bitter liquid of the beverage. The text \"NEW COFFEE FLAVOUR\" combined with the product box at the bottom reveals that this is an advertisement for Karaliski ice cream. The metaphor suggests a fusion or cross-pollination of flavors, implying that the new ice cream flavor is coffee-infused, inviting consumers to imagine the rich taste of coffee within the creamy texture of the treat.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 12,
+    "generatedNote": "The image constructs a surreal metaphor where champagne bubbles form a winding path through space, leading to a moon face. A woman in futuristic armor acts as a guide, pouring the liquid into this cosmic stream. This visualizes the text 'Night is a Journey,' suggesting that Italiana champagne transforms the passive experience of evening into an active, magical voyage. The bubbles represent the drink itself, serving as a vehicle for escape and transformation through time and space.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 13,
+    "generatedNote": "The image employs an abandoned vintage radio and a sign reading 'Will work for batteries' as a visual metaphor for obsolescence and automation. The text overlay explicitly states that human effort is replaced by computer programs, drawing a parallel between the discarded physical device and the new smartphone app from RadioCentras. This serves as a commentary on how technology renders both old media and human labor redundant, positioning the digital app as the inevitable successor to traditional radio broadcasting.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 14,
+    "generatedNote": "The advertisement uses a computer mouse trapped inside a glass vessel to symbolize the digital or virtual realm, contrasting it with a bottle and glass of Kalnapilis beer representing physical reality. The slogan 'We're for the real thing' clarifies the metaphor: while technology connects us virtually, the beer is for authentic social gatherings ('Time to get together'). The visual suggests that the 'real thing' involves tangible presence and connection, moving beyond the screen-based isolation implied by the contained mouse.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 15,
+    "generatedNote": "This advertisement employs a visual metaphor where the Poett spray can is equated with an idyllic beach environment. By placing the can against a backdrop of turquoise waters and blue skies, the image suggests that the product captures the essence of a 'Mar Azul' (Blue Sea) day. The gesture of holding the can implies releasing this perfect atmosphere into the air, promising consumers a refreshing, tropical experience that transforms their surroundings into a paradise.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 16,
+    "generatedNote": "A personified orange walks toward an 'ORGAN DONATION' arrow while holding a fruit segment, creating a visual metaphor where the fruit's internal parts represent human organs. The tagline 'Only the good ones get in' operates on two levels: promoting Hortifruti's quality produce and encouraging organ donation by implying that only morally or physically 'good' candidates are worthy. The anthropomorphized orange acts as a friendly mascot, making the serious subject of organ donation approachable and linking health vitality to the freshness of high-quality fruit.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 17,
+    "generatedNote": "The infographic uses a phallic cucumber to represent male dominance and chauvinism within creative festivals. Survey data from men reveals that 42% cite 'Male chauvinism' as the reason for the lack of female panel members, a statistic visually linked to the main body of the vegetable. The segmented nature of the cucumber complements the finding that 'It's always the same ones who get a piece of the cake,' suggesting men monopolize opportunities. The crude visual metaphor serves to highlight the aggressive and exclusionary nature of male bias in these professional spaces.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 18,
+    "generatedNote": "The image displays a silver fork, a tool for eating. The text highlights World Food Day and the statistic that hunger kills children. The visual metaphor equates the fork with nourishment, suggesting that donations function as sustenance for starving children. By linking 'Your donation nourishes' to the image of a fork, the advertisement transforms the act of giving into the act of feeding, symbolizing life-saving support.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 19,
+    "generatedNote": "This advertisement reimagines Hokusai's 'The Great Wave off Kanagawa,' replacing the ocean with a massive surge of coffee beans. The white foam caps mimic the traditional wave's crest, representing the milk component, while the dark brown body signifies the coffee. The text 'Less Milk More Coffee' reinforces this visual metaphor, positioning the Flat White as an intense, robust beverage where the coffee flavor dominates over the dairy, creating a bold and memorable brand identity for Coffee Inn.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 20,
+    "generatedNote": "Failed after 3 attempts: 'The image utilizes a visual metaphor of specialized encyclopedias to represent culinary expertise and scientific rigor. By depicting ingredients like bread, meat, and cheese as su",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 21,
+    "generatedNote": "This advertisement uses a black lace bra to metaphorically represent an exclusive Audi paint color named 'Black Samantha'. By juxtaposing intimate fashion with automotive branding, the ad suggests that car customization offers a level of precision and exclusivity comparable to high-end lingerie. It implies that finding the perfect car color is as intimate and personal as choosing a specific shade for clothing, bridging the gap between automotive engineering and aesthetic expression.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 22,
+    "generatedNote": "The visual metaphor equates the dynamic movement of cars with the action of football players. Tire tracks from vehicles form the silhouettes of athletes on the pitch, suggesting that the 'passion' associated with the brand is as impactful and energetic as the sport itself. It implies that Audi leaves a lasting mark wherever it goes, mirroring the intensity of the match.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 23,
+    "generatedNote": "The visual metaphor depicts silhouettes of people holding hands to create a continuous line along the road, serving as a visual representation of lane markings. This imagery illustrates the 'active lane assist' technology, which functions as an invisible guide keeping the vehicle on course. The text 'You'll never drive alone' connects this human connection to the car's support system, implying that the technology prevents drivers from getting lost or distracted ('taking you out of lane'), ensuring a safe and guided journey.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 24,
+    "generatedNote": "The advertisement uses a visual metaphor equating Volkswagen New Beetles with red blood cells flowing through an artery. By placing the cars inside the circulatory system, the ad suggests that driving the vehicle triggers a physiological response similar to excitement or stress—specifically, a faster heart rate. The unifying red color links the car to vitality and passion, implying the Beetle is an energetic force that integrates seamlessly into the consumer's life.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 25,
+    "generatedNote": "The advertisement utilizes a visual pun on the word 'tan,' comparing the golden-brown color of fried potatoes to human skin tanned by the sun. The image juxtaposes the deep fryer with perfectly browned fries, suggesting the appliance acts like sunlight, providing an ideal environment for this 'sun-kissed' transformation. This metaphor implies that the Black & Decker Deep Fryer offers a safe and effortless way to achieve the perfect culinary color.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 26,
+    "generatedNote": "The image juxtaposes a handgun and a human head separated by a bullet, evoking themes of violence and conflict. The text subverts this physical imagery by asserting that 'Debate will always be the stronger weapon.' This metaphor posits intellectual discourse as a superior force to physical power, reinforcing the campaign's message for a Switzerland without an army.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 27,
+    "generatedNote": "The image constructs the word 'Cocaine' using a roller coaster track, with a car crashing at the end. This visual metaphor equates the drug experience to an amusement park ride: initially thrilling and exciting, but ultimately leading to a fatal crash. The accompanying text reinforces this warning, highlighting that while the initial high is enjoyable, the long-term consequences are unpredictable and destructive. By personifying the drug as a dangerous ride, the advertisement warns against the allure of cocaine, emphasizing that the 'fun' is a facade for a catastrophic end.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 28,
+    "generatedNote": "The image employs a surreal visual metaphor where a person is swimming in a bathroom sink filled with water from a dripping tap. This exaggeration serves to highlight the absurdity and scale of water waste caused by leaving taps running. The single drop falling into the pool represents the continuous, seemingly insignificant loss of resource that accumulates over time, ultimately resulting in significant excess (enough for a swim). It underscores the environmental message that small habits lead to substantial waste.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 29,
+    "generatedNote": "The image depicts a surreal scene where a human figure is constructed entirely from matchsticks, symbolizing the origin of a burn or intense skin irritation. The figure is captured in a kicking motion that ignites its leg with fire, representing the pain and inflammation caused by friction or heat. In contrast, a small, white smoke-like entity represents relief and calmness. A tube of Fenistil gel squeezes out a soothing substance onto this smoke figure, visually illustrating the product's efficacy in extinguishing the \"fire\" of irritation and soothing the skin.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 30,
+    "generatedNote": "The image uses a shopping cart transformed into a prison cage containing distressed figures to symbolize the hidden consequences of consumerism. It suggests that purchasing habits trap individuals and society in cycles of exploitation and environmental harm, prompting the question 'What's behind the things we buy?' to encourage ethical consumption.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 31,
+    "generatedNote": "The image depicts a couple on a beach at sunset. The woman has a DSLR camera for a head, displaying the viewfinder image. The man has a large finger where his head should be. This surreal visual metaphor illustrates the concept of 'Photolovers,' suggesting that photography is so integral to their identity and relationship that it replaces their physical heads. It conveys a deep passion for the craft, aligning with the brand's positioning as an expert in image services and multimedia solutions.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 32,
+    "generatedNote": "The image displays a black cord knotted into an infinity symbol ($\\infty$), directly visualizing the slogan 'Infinite opportunities.' This metaphor implies that joining the Al-Futtaim Group offers limitless career paths and continuous professional growth for ambitious UAE nationals, turning potential into an endless journey of success.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 33,
+    "generatedNote": "The image displays an empty playpen with scattered dirt and toys outside its bars, suggesting the baby has escaped or moved freely beyond its traditional confinement. This visual metaphor recontextualizes the playpen not as a cage but as a symbol of past restriction. Combined with the text 'More freedom for your baby,' it implies that the Vanille-Fraise clothing allows infants to move naturally and explore their environment without being restricted by containment, promoting active play over passive safety.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  }
+]
