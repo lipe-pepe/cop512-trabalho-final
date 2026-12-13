@@ -2,7 +2,7 @@
 
 Este relatório apresenta a análise dos resultados: quais testes foram feitos, como cada número foi
 calculado e o que se pode concluir. O experimento é descrito nos outros documentos: a visão geral em
-[PROJETO.md](../PROJETO.md), a geração das respostas em [parte-1](../parte-1/README.md) e o juiz em
+[README principal](../README.md), a geração das respostas em [parte-1](../parte-1/README.md) e o juiz em
 [parte-2](../parte-2/README.md).
 
 ## Resumo

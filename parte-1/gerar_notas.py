@@ -2,11 +2,10 @@
 # requires-python = ">=3.11"
 # dependencies = ["ollama", "jsonschema"]
 # ///
-"""Versão local do notebook SemioticsUnderstadingBenchmark.ipynb.
+"""Gera as interpretações das metáforas visuais com os dois modelos Qwen.
 
-Prompt, schema, modelos e parâmetros são os do notebook. Única diferença na
-geração: cada nova tentativa após uma falha usa outra seed (a primeira usa a
-original), porque repetir com a mesma seed tende a repetir a mesma falha.
+Cada nova tentativa após uma falha usa outra seed (a primeira usa a original),
+porque repetir com a mesma seed tende a repetir a mesma falha.
 
 Uso: uv run gerar_notas.py [--modelo 4b|9b] [--ids 5 6 7] [--todas]
 Por padrão, processa só as imagens com nota humana. Pode ser interrompido e

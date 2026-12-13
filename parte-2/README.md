@@ -2,7 +2,7 @@
 
 Nesta etapa, um modelo de linguagem, o **juiz**, compara cada interpretação gerada na parte 1 com a
 nota escrita pelos anotadores humanos do VisMet e dá uma nota de 1 a 10 para o quanto as duas
-expressam a mesma interpretação. A visão geral do projeto está em [PROJETO.md](../PROJETO.md).
+expressam a mesma interpretação. A visão geral do projeto está em [README principal](../README.md).
 
 ## Arquivos
 

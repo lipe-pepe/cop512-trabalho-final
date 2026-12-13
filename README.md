@@ -1,6 +1,6 @@
 # Avaliação de interpretações de metáforas visuais com LLM como juiz
 
-Trabalho final da disciplina COP512, Tecnologias Cognitivas (UFRJ).
+Trabalho final da disciplina COP512, Tecnologias Cognitivas (UFRJ). Alunos: _Aline Capucho_ e _Felipe Pêpe_.
 
 ## Objetivo
 
@@ -36,13 +36,13 @@ rodam com o [uv](https://docs.astral.sh/uv/), que instala as dependências.
 ## Estrutura
 
 ```
-PROJETO.md                  este documento
+README.md                   este documento
 data/
   data.json                 353 imagens do VisMet, com classificação e notas humanas
   images/                   350 das imagens (3 não estão mais disponíveis no site)
 referencias/                artigo de referência (PUB)
 parte-1/                    geração das interpretações com os Qwen
-  gerar_notas.py, baixar_imagens.py, notebook original
+  gerar_notas.py, baixar_imagens.py
   resultados_qwen_notes.json
 parte-2/                    avaliação pelo juiz
   avaliar_notas.py, prompts anteriores, avaliação humana

@@ -3,15 +3,14 @@
 Nesta etapa, dois modelos de visão e linguagem (VLMs) recebem imagens do acervo
 [VisMet](http://www.vismet.org/VisMet/) e escrevem uma nota explicando a metáfora visual de cada
 uma. Na etapa seguinte, um modelo juiz compara essas notas com as dos anotadores humanos. A
-visão geral do projeto está em [PROJETO.md](../PROJETO.md).
+visão geral do projeto está em [README principal](../README.md).
 
 ## Arquivos
 
 | Arquivo | Conteúdo |
 |---|---|
-| `SemioticsUnderstadingBenchmark.ipynb` | Notebook original, feito para o Google Colab. |
 | `baixar_imagens.py` | Baixa as imagens do site do VisMet para `../data/images/`. |
-| `gerar_notas.py` | Versão local do notebook: gera as notas com os dois modelos. |
+| `gerar_notas.py` | Gera as notas com os dois modelos. |
 | `response_schema.json` | Formato das respostas definido no início do projeto. O schema usado de fato está em `gerar_notas.py`, que acrescenta o campo `version`. |
 | `resultados_qwen_notes.json` | Notas geradas. É criado na primeira execução de `gerar_notas.py`. |
 
@@ -64,7 +63,8 @@ enviadas.
 **O que é pedido:** identificar a metáfora visual implícita e explicar seu sentido em até
 550 caracteres, respondendo em JSON. O prompt é escrito em inglês, mas não fixa o idioma da resposta.
 
-**Falhas:** uma resposta fora do formato é pedida de novo, até três tentativas no total. Se todas
+**Falhas:** uma resposta fora do formato é pedida de novo, até três tentativas no total. A primeira
+usa a seed original, e as seguintes usam outra, porque repetir a mesma seed tende a repetir a mesma falha. Se todas
 falharem, o item é salvo com `status: "error"`.
 
 **Imagens processadas:** por padrão, as 199 que têm nota humana, pois só elas podem ser comparadas.
@@ -94,23 +94,11 @@ Por falta de tempo, não foram geradas respostas para todas as 199 imagens com n
 **105 imagens têm resposta válida dos dois modelos**, e só elas entram nas análises. O arquivo também
 tem respostas para imagens sem nota humana, geradas com `--todas`, que não são usadas.
 
-## Diferenças em relação ao notebook
-
-O prompt, o schema, os modelos e os parâmetros são os mesmos. Mudam:
-
-- **Imagens:** vêm do site do VisMet, e não do Google Drive.
-- **Seleção:** o notebook processa uma faixa de IDs; o script, as imagens com nota humana.
-- **Novas tentativas:** a primeira usa a seed original e as seguintes usam outra, porque repetir a
-  mesma seed tende a repetir a mesma falha.
-
-A execução salva no notebook é parcial: cobre os IDs 5 a 30 e o registro termina no ID 26 do
-modelo de 9b.
-
 ## Limitações
 
 - **Tamanho e contexto variam juntos.** O modelo maior também tem a janela maior, então uma
   diferença entre os dois não pode ser atribuída a um único fator.
-- **A confiança declarada varia pouco.** Na execução salva no notebook, quase todos os valores são
-  0,95, o que limita seu uso na análise.
+- **A confiança declarada varia pouco.** 218 das 297 respostas válidas declaram 0,95, o que limita
+  seu uso na análise.
 - **O resultado pode variar entre máquinas.** Mesmo com a seed fixa, hardware e versões diferentes
   do Ollama podem gerar textos diferentes. O ideal é gerar todas as notas no mesmo ambiente.
