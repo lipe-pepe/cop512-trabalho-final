@@ -19,7 +19,7 @@ from pathlib import Path
 import ollama
 
 HERE = Path(__file__).resolve().parent
-DATA_PATH = HERE.parent / "data.json"
+DATA_PATH = HERE.parent / "data" / "data.json"
 NOTES_PATH = HERE.parent / "parte-1" / "resultados_qwen_notes.json"
 OUTPUT_PATH = HERE / "resultados_juiz.json"
 

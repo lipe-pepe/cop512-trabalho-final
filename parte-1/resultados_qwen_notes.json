@@ -290,7 +290,7 @@
   {
     "status": "error",
     "imageId": 7,
-    "generatedNote": "Failed after 3 attempts: \"This image employs a courtroom metaphor to create a pun on the word 'execution.' The Fridrih Mushrooms are depicted as defendants found guilty of 'perfect execution,' which humoro",
+    "generatedNote": "Image file not found locally.",
     "confidenceScore": 0.0,
     "version": "qwen3.5:4b",
     "contextWindow": 8192
@@ -394,7 +394,7 @@
   {
     "status": "error",
     "imageId": 20,
-    "generatedNote": "Failed after 3 attempts: 'The image utilizes a visual metaphor of specialized encyclopedias to represent culinary expertise and scientific rigor. By depicting ingredients like bread, meat, and cheese as su",
+    "generatedNote": "Image file not found locally.",
     "confidenceScore": 0.0,
     "version": "qwen3.5:4b",
     "contextWindow": 8192
@@ -502,5 +502,2205 @@
     "confidenceScore": 0.98,
     "version": "qwen3.5:9b",
     "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 34,
+    "generatedNote": "The image features scattered puzzle pieces and wilted roses on a wooden floor, representing fragility and brokenness. A tube of Henkel Superbond glue, shaped like a puzzle piece, is displayed with the text 'Put it back together.' The visual metaphor suggests that the adhesive can repair shattered objects, extending the concept to fixing broken relationships or restoring what was lost, positioning the product as a solution for restoration and mending.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 35,
+    "generatedNote": "The visual metaphor shows a man planting a bush, but his hands are replaced by a stack of giant hands holding the plant up. This exaggeration represents physical strain and overexertion, illustrating the idea of doing things one is 'not built for.' It connects everyday activities like gardening to the risk of muscle pain, positioning Voltaren Pain Relief Gel as a necessary aid for managing discomfort from strenuous tasks.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 37,
+    "generatedNote": "This artwork uses a puppetry metaphor to critique political leadership. Two figures are connected by strings to a distant crowd, symbolizing that politicians are mere puppets controlled by public opinion or hidden forces. One stands on a pedestal while the other falls, illustrating the precarious nature of power and how leaders can be toppled or manipulated at will. The red sky implies a tense atmosphere, highlighting the danger inherent in this controlled political landscape.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 38,
+    "generatedNote": "The image portrays the Grim Reaper burdened by a grandfather clock strapped to his back. This visual metaphor links Death directly with Time, suggesting that mortality is the inevitable conclusion of time's passage. By carrying the clock, Death personifies the weight of finite existence, implying that time itself is the heavy load leading to the end.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 39,
+    "generatedNote": "The image depicts a newspaper lying on a drain grate with green oil dripping onto it. This visual metaphor suggests that information or news is being treated as waste or pollution, or perhaps 'drained' away in a contaminated environment. It implies a society where truth is discarded alongside toxic byproducts.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 40,
+    "generatedNote": "The image depicts an apple being consumed until only the core remains, labeled 'Curriculum Vitae'. This visual metaphor suggests that a CV is the essential summary of one's life journey. The whole apple represents a full life, while the progression to the core signifies how a professional history distills down to the fundamental experiences and achievements that define a person over time.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 41,
+    "generatedNote": "In this artwork titled 'Droga' (Road), the asphalt path transforms into a soft, protective blanket enveloping a sleeping child. This visual metaphor suggests that the journey of life offers comfort and safety, wrapping the traveler in a cocoon of dreams while gazing up at a starry night sky.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 42,
+    "generatedNote": "The image features a hand holding a remote control aimed at a television displaying a classic Western standoff behind blue curtains. This visual metaphor suggests that modern media consumption grants viewers active control over their entertainment, transforming passive watching into an interactive 'duel' where technology dictates the narrative flow. It critiques or celebrates the shift from traditional storytelling to viewer-mediated experiences in the digital age.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 43,
+    "generatedNote": "A giant hand extends a finger as a platform for a long line of people marching forward, led by a flag bearer. This metaphor implies that the masses are being directed or controlled by a singular authority figure, suggesting top-down leadership where the population is merely following the path set by power.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 44,
+    "generatedNote": "The image portrays a distorted, faceless humanoid figure with an oversized mouth consuming food from a spoon. This visual metaphor suggests that hunger warps human identity, reducing the individual to a mere vessel for consumption. The grotesque anatomy emphasizes the primal drive to eat, implying that extreme deprivation distorts the self into something monstrous yet desperate, highlighting the insatiable nature of need.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 45,
+    "generatedNote": "The artwork contrasts a hand painting a fresh green leaf with a large, withered brown leaf attached to the same hand by a long stem. Metaphorically, this represents the 'Green Economy' transition. The green leaf symbolizes sustainability and new growth, while the brown leaf signifies the old, unsustainable economy or environmental decay. The physical tether implies that building a green future is inextricably linked to—and perhaps burdened by—the legacy of the past.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 46,
+    "generatedNote": "The image presents a surreal tableau where a tipped cup pours a stream of soldiers and tanks instead of liquid onto a map-like surface. This metaphor visualizes war as an overwhelming, fluid force that can unexpectedly spill from mundane daily life, transforming a peaceful domestic scene into a chaotic battlefield.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 47,
+    "generatedNote": "This ad reimagines 'The Three Little Pigs,' placing the pigs safely inside a Volkswagen Touran while the wolf stands outside helpless. The visual metaphor equates the car's interior with a secure fortress, suggesting that its specific safety pack for children effectively shields them from external dangers, much like the brick house protected the pigs in the original story.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 48,
+    "generatedNote": "This image reimagines the Madonna and Child iconography by overlaying bullet holes across the figures, transforming a symbol of divine peace into a victim of violence. The large hole obscuring the mother's face serves as a powerful metaphor for the physical and psychological trauma inflicted by war, literally 'scarring' the canvas of humanity. It juxtaposes the innocence of the sleeping child with the brutality of conflict, emphasizing that war destroys not just lives but the very fabric of peace and protection.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 49,
+    "generatedNote": "The visual metaphor constructs a map of the United States using cheeseburgers to represent flight costs. By stating 'Fly to America for only 242 cheeseburgers,' the ad equates the price of airfare with a quantity of affordable fast food. This implies that traveling to the US is an accessible, budget-friendly option for students, framing the expense as something manageable and comparable to everyday food purchases rather than a luxury or high cost.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 50,
+    "generatedNote": "The image depicts a human head containing a winding path leading to a sign labeled \"RESTROOM,\" symbolizing the mental effort to retrieve vocabulary in a new language. The text \"Quick! Where's the...\" emerging from the mouth highlights the struggle to find words. The slogan \"Get it out faster\" implies that Inlingua helps learners navigate this internal maze more efficiently, enabling quicker word retrieval and improved fluency.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 51,
+    "generatedNote": "The image features a floating piano chained with a keyhole, symbolizing a locked cultural treasure or skill. A boy points at it from afar while another waits at a bus stop. The Inlingua logo displays a key, reinforcing the metaphor that language learning is the 'key' unlocking access to new worlds, skills like music, and cultural experiences.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 52,
+    "generatedNote": "The image features a speech bubble constructed from heavy metal safe doors, merging communication with security and value. Inside, English text warns against 'cheap stuff.' The Russian text on the doors appears to be a flawed machine translation resulting in nonsense ('This fire did not become'). This metaphor critiques 'cheap' language learning or bad translations, suggesting that low-quality education leads to gibberish, whereas Inlingua offers high-quality instruction.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 53,
+    "generatedNote": "A construction worker stands with his torso painted to resemble a bag of cement, complete with weight markings. This visual metaphor equates body fat with heavy building materials, reinforcing the slogan 'Fat can't hide.' It suggests that excess weight is as obvious and substantial as raw materials on a job site, implying that fitness is necessary to manage this visible burden.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 54,
+    "generatedNote": "The image depicts a man reading a book while dressed in superhero gear, seemingly gliding over a cityscape. This visual metaphor suggests that reading stories allows for mental travel and adventure, transporting the reader to new worlds. The text 'Where will yours take you?' reinforces this idea of escapism and exploration through literature.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 55,
+    "generatedNote": "The image depicts a sofa constructed from large, porous biscuits or crumbs, visually exaggerating the accumulation of debris on furniture. This surreal construction serves as a visual pun for the product's name, 'Crumb-Sucker,' implying that the vacuum cleaner is powerful enough to handle extreme messes and restore the surface.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 56,
+    "generatedNote": "The image shows two men in identical poses throwing stones, creating a visual duplication that implies time passing or continuous action. The text 'Updated every second' connects this physical motion to digital news updates. The metaphor suggests the rapid, real-time flow of information regarding conflict (indicated by Tunisian flags), visualizing how violent events are constantly reported and refreshed in the news cycle.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 57,
+    "generatedNote": "This stencil portrays a soldier figure with a yellow smiley face instead of a human head, holding a weapon. The visual metaphor juxtaposes the cheerful, innocent iconography of a smiley face with the grim reality of armed conflict. This contrast critiques the absurdity of war, suggesting the dehumanization of soldiers or the dark irony of finding 'happiness' amidst violence and destruction.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 58,
+    "generatedNote": "This cartoon depicts a businessman's suit being walked on a leash by a smartphone. The visual metaphor suggests that technology has become our master rather than our tool. We are slaves to our devices, carrying them everywhere like pets, highlighting the dependency and control smartphones exert over modern human life.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 59,
+    "generatedNote": "The cartoon depicts a knight representing England, identifiable by the St George's Cross on his shield, struggling against a massive red dragon labeled 'EU'. The dragon sheds red ribbons, symbolizing 'red tape' or bureaucratic regulations. This visual metaphor illustrates the UK's struggle against the overwhelming bureaucracy of the European Union, portraying it as a burdensome beast.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 60,
+    "generatedNote": "The artwork 'Domador' depicts a figure hunched over a smartphone, holding it in one hand and a burning whip in the other. The title suggests a 'tamer,' implying the smartphone is a dangerous beast or addiction. The burning whip metaphorically represents the violent, destructive force required to control technology, or the self-destructive nature of digital obsession.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 61,
+    "generatedNote": "The image uses an hourglass to symbolize the finite nature of time available to address climate change. The top bulb contains melting ice and glaciers, representing the environmental crisis, while the bottom bulb shows a modern cityscape submerged in rising water levels. This visual metaphor suggests that without immediate action, our current way of life (represented by the city) will be overwhelmed by the consequences of global warming (rising sea levels). The text 'We are running out of time' emphasizes the urgency to act before it is too late.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 62,
+    "generatedNote": "The image depicts a turtle whose carapace is textured to resemble a human brain. This visual metaphor equates the protective shell with the seat of intelligence, suggesting that wisdom or complex thought resides within the creature's hard exterior. It creates a surreal juxtaposition between the slow-moving animal and the intricate structure of the human mind.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 63,
+    "generatedNote": "The image depicts three Grim Reapers representing Latvian history: Middle Ages, Soviet times, and the 21st century. The medieval Reaper holds a traditional scythe. The Soviet-era figure wields a sickle aggressively, symbolizing state violence or famine. The modern Reaper wears headphones and casually handles a mechanized tool, suggesting death has become mundane, industrialized, or desensitized in contemporary society.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 64,
+    "generatedNote": "The image uses a visual metaphor of a 'fall from grace.' A man wearing a halo, symbolizing virtue or trustworthiness, is plummeting downwards while surrounded by banknotes. This juxtaposition critiques financial corruption or the collapse of a respected banking figure, suggesting that greed or unethical behavior led to his downfall.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 65,
+    "generatedNote": "Three missiles with faces stand upright, their tips sprouting green leaves like tree branches. The Norwegian flags on the fins ground the image in a specific national context. This visual metaphor represents disarmament and the transformation of weapons into symbols of nature and life. By depicting missiles as living trees bearing olive-like foliage, the artwork suggests that peace can grow from destruction, aligning with the title 'Norway for peace.'",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 66,
+    "generatedNote": "The image depicts a woman standing inside a flower pot, receiving 'water' from a watering can that pours red hearts instead of liquid. This visual metaphor plays on the concept of nurturing or 'watering' someone with affection. It suggests that love is the essential nourishment required for her well-being, treating human emotional needs like the physical care of a plant. The lightning in the background contrasts with the warmth of this affectionate gesture.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 67,
+    "generatedNote": "This sketch depicts a figure in a suit whose head is replaced by a chaotic pile of wooden planks and screws. The visual metaphor suggests rigidity, emotional hardness, or being 'wooden' in one's approach. It implies that the individual has become stiff, unfeeling, or overly structured, perhaps prioritizing construction or logic over human emotion, effectively hiding their true self behind layers of cold, hard materials.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 68,
+    "generatedNote": "The sketch depicts a figure viewed from behind, their back pierced by numerous pins, thumbtacks, and daggers. This visual metaphor strongly evokes the concept of betrayal or being 'stabbed in the back.' The sharp objects embedded in the flesh represent emotional wounds, hidden trauma, or the cumulative pain inflicted by others without consent. It illustrates the vulnerability of feeling attacked from a position of trust or proximity, turning everyday objects into instruments of harm.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 69,
+    "generatedNote": "The artwork depicts a grotesque face contorted in a scream, emerging from a dark void against a tiled wall. This visual metaphor equates fear with physical distortion and overwhelming intensity. The darkness suggests an abyssal force consuming the self, while the screaming expression externalizes internal terror. Titled 'Fear!', the piece presents fear not merely as an emotion but as a visceral, almost monstrous reality that warps perception and expression.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 70,
+    "generatedNote": "This artwork depicts the European Union flag peeling away from a wall like damaged wallpaper, symbolizing disintegration or the erosion of unity. An elderly man sits below, painting blue paint onto his clothes or attempting repairs, representing the weary struggle to maintain cohesion amidst fragmentation. Scattered paint chips emphasize the loss of integrity. Created in 2012, this visual metaphor likely critiques the fragility of European integration during the Eurozone crisis, suggesting that the foundational structure is crumbling and requires difficult maintenance.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 71,
+    "generatedNote": "The visual metaphor equates a crashing economic graph with a violent lightning storm striking a businessman's umbrella. The text 'Enough with allegories!' suggests a critique of using metaphors to obscure harsh realities, implying that the crisis is direct and undeniable rather than an abstract concept.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 72,
+    "generatedNote": "The lifebuoy symbolizes a financial bailout, while the iron anvil represents the heavy weight of economic power. Tied together by a rope, the metaphor implies that these 'rescues' are not free acts of charity but are inextricably linked to—and perhaps weighed down by—the unyielding interests and burdensome conditions of the economic elite.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 73,
+    "generatedNote": "The cartoon depicts a political wrestling match where the Labour party candidate (top, smiling) dominates the Nationalist candidate (bottom, upside down). This visual metaphor represents the polling data showing Labour with a significant lead over their opponents during the 2013 election campaign.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 74,
+    "generatedNote": "This cartoon titled \"Global Chess\" uses a chessboard to represent international relations. The white pieces symbolize developed, high-tech nations (indicated by computers, cars, nuclear symbols) standing tall and armed. The black pieces represent developing nations (\"third world\"), depicted with darker tones and symbols of labor or subservience like carrying loads. The metaphor critiques the global power imbalance, suggesting that geopolitical strategy is a game played by the powerful against the vulnerable, where one side dominates the other.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 75,
+    "generatedNote": "The illustration depicts a bank vault door with the European Central Bank logo mounted on a block of Swiss cheese. This visual metaphor critiques the Euro crisis, implying that the Euro currency or the European economy is 'full of holes'—symbolizing financial instability, structural weaknesses, and fragility—despite the ECB's role as a guardian of stability.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 31,
+    "generatedNote": "The image depicts a couple on a beach where the woman's head is replaced by a DSLR camera, visually literalizing the title 'Photolovers.' This metaphor suggests an obsessive passion for photography that supersedes human identity, implying that capturing images is their primary mode of being. The romantic context of the couple blends the concept of loving a person with loving the craft, positioning photography as a profound, shared existence. It serves as a branding device for Sonimagfoto & Multimedia, framing their event as a gathering where this intense love for visual storytelling converges.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 32,
+    "generatedNote": "The image features a black cord shaped into an infinity symbol (∞), serving as a direct visual metaphor for the text 'Infinite opportunities.' This representation suggests endless continuity and limitless potential, reinforcing the message about career growth for UAE nationals. The physical nature of the cord anchors this abstract concept, implying that the brand provides the necessary foundation or strength to navigate these endless possibilities within the Al-Futtaim Group.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 33,
+    "generatedNote": "The image creates an ironic visual metaphor by placing a playpen—a symbol of confinement—next to the text 'More freedom for your baby.' This juxtaposition challenges the viewer's assumption that cages limit liberty. The presence of waste (poop) both inside and outside the pen, along with scissors, suggests that the messy reality of childhood transcends physical boundaries. The metaphor implies that true freedom might be found within safe constraints or is a playful subversion of the idea that babies are naturally caged.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 34,
+    "generatedNote": "The image depicts a scattered jigsaw puzzle and rose petals on a wooden floor, symbolizing a fractured relationship or broken heart. A specific puzzle piece features a tube of Superbond glue, acting as the solution to reassemble the pieces. The text 'Put it back together' serves as a pun: literally referring to fixing the puzzle and figuratively suggesting that the adhesive product can mend broken relationships or objects. The metaphor extends beyond physical repair to imply emotional restoration through bonding.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 35,
+    "generatedNote": "The visual metaphor depicts a man engaging in strenuous gardening work, holding a large shrub with affection despite digging holes nearby. This imagery supports the text 'Because we do things we're not built for,' implying that manual labor causes physical pain and discomfort. The ad suggests Voltaren Pain Relief Gel is necessary to alleviate this strain, framing the product as a solution for unexpected bodily stress during activities humans are not naturally designed to perform.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 37,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 38,
+    "generatedNote": "The image depicts the Grim Reaper carrying a large grandfather clock on his back, creating a visual metaphor for the inextricable link between time and mortality. The heavy burden suggests that death is the inevitable conclusion of time's passage, or perhaps that the weight of existence itself carries us toward our end. It symbolizes the finality of time and the unavoidable journey from birth to death.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 39,
+    "generatedNote": "The image depicts a newspaper lying on pavement, cut into parallel strips to resemble a metal drain grate. A stream of green liquid, resembling oil or grease, drips onto it from above. This visual metaphor transforms the medium of information into an object of waste management and urban infrastructure. It suggests themes of disposability, pollution, or the contamination of news by the gritty reality of city life, implying that media can be discarded or overwhelmed by external forces.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 40,
+    "generatedNote": "The image displays three apples in stages of consumption—whole, bitten, and hollowed out—under the text 'Curriculum Vitae.' This visual metaphor suggests that a CV represents one's life story ('Vitae'), which is something to be consumed or scrutinized until it is depleted. The progression implies that reviewing a resume is an act of consumption, stripping away layers to reveal the core essence, or highlighting the finite nature of personal history presented in such documents.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 41,
+    "generatedNote": "The image depicts a figure curled under a vast, flowing purple fabric that resembles a winding road stretching into a starry night sky. Titled 'Droga (road)', this visual metaphor transforms the concept of a journey into a soft, protective embrace. Instead of a harsh or distant path, the road is depicted as a comforting blanket, suggesting themes of safety, dreams, and the gentle nature of life's travels.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 42,
+    "generatedNote": "The image depicts a television set framed by blue stage curtains, presenting a cowboy character in a dramatic pose with drawn guns. A hand enters from the right holding a remote control, suggesting the viewer's power to manipulate or select this 'duel'. The metaphor combines theater and television to comment on the artificiality of media narratives and the controlled nature of entertainment consumption.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 43,
+    "generatedNote": "A large hand points forward while a line of people marches on its index finger, led by a figure with a red flag. This visual metaphor symbolizes authoritarian control or political manipulation, suggesting that an individual leader directs the masses like soldiers. It implies a lack of free will and represents a regime where citizens are mobilized under strict command rather than genuine choice.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 44,
+    "generatedNote": "The artwork visualizes 'Hunger' as a consuming, almost monstrous force rather than a simple physiological state. The distorted anatomy—specifically the exaggerated head and elongated features—suggests that hunger physically reshapes and consumes the self. By depicting a grotesque figure actively feeding, the artist transforms an internal sensation into a tangible, insatiable entity, emphasizing the overwhelming power of appetite to distort reality and identity.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 45,
+    "generatedNote": "The image depicts a hand using a brush and ink to paint a fresh green leaf, positioned against a backdrop of a withered, brown leaf. This visual metaphor for the 'Green Economy' illustrates the active creation and transition from traditional, decaying economic models (the dead leaf) toward sustainable growth and environmental vitality (the painted green leaf). It suggests that the new economy is an intentional act of renewal.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 46,
+    "generatedNote": "A giant teacup pours dark liquid that transforms into a massive army of soldiers marching across a table surface, flanked by oversized spoons and military vehicles. This surreal metaphor equates military conflict with a beverage, suggesting war is 'served' or trivialized like coffee. The contrast between domestic objects (spoons, cup) and instruments of violence (tanks, soldiers) implies the absurdity or inevitable consumption of political warfare.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 47,
+    "generatedNote": "This advertisement employs a visual metaphor based on 'The Three Little Pigs' fairy tale to promote child safety features. A menacing wolf figure stands outside, representing danger, while three pig children look out safely from the windows of a Volkswagen Touran. The car functions as the sturdy brick house that protects the family. This narrative positions the vehicle as a secure sanctuary for children, highlighting its 'Specific Safety Pack' designed to shield passengers from external threats and reinforce parental trust in child safety.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 48,
+    "generatedNote": "The image uses bullet holes superimposed over a painting of a mother and child to visualize the concept that 'War leaves many scars.' By depicting physical damage directly on the human face, the artwork transforms abstract violence into a visceral representation of war's impact on innocence and maternal bonds. The scattered debris suggests pervasive destruction, while the serene expression of the subjects contrasts sharply with the violent imagery, emphasizing the tragedy faced by war orphans in Iraq.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 49,
+    "generatedNote": "The visual metaphor equates the monetary cost of international travel with the value of food. By arranging cheeseburgers into the shape of the United States and stating the flight price is 'only 242 cheeseburgers,' the ad humorously suggests that student flights are so affordable they rival the cost of a large meal. This tangible comparison makes the abstract concept of cheap travel relatable and emphasizes extreme value for students.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 50,
+    "generatedNote": "The image depicts a human head where the brain is visualized as a complex path made of books leading to a 'RESTROOM' sign, while the mouth asks 'QUICK! WHERE'S THE...'. This metaphor suggests the mind is filled with knowledge (books) and navigating it feels like searching for an exit. The slogan 'Get it out faster' likely plays on language fluency—expressing oneself quickly—but humorously contrasts with the visual of looking for a restroom, implying mental urgency or the overwhelming nature of learning.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 51,
+    "generatedNote": "The image depicts a boy pointing excitedly at a chained piano floating above a bus stop, symbolizing a desired but locked opportunity. The prominent key in the corner represents the solution provided by Inlingua Language School. The metaphor suggests that language learning acts as the essential key to unlocking new skills, cultural experiences, or personal potential that were previously inaccessible, turning abstract desire into tangible achievement.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 52,
+    "generatedNote": "The image depicts a speech bubble constructed from heavy metal plates resembling a secure safe. Inside, English text warns, \"I WOULDN'T DRINK THAT CHEAP STUFF IF I WERE YOU,\" while the doors bear Russian text completing the sentence. This visual metaphor suggests that language acts as a container for meaning; without knowing the language, one cannot fully grasp the warning, implying that learning it is necessary to avoid being misled by \"cheap stuff.\"",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 53,
+    "generatedNote": "The visual metaphor depicts a construction worker whose belly is covered with a bag of cement, equating excess body fat with heavy building material. The text 'FAT CAN'T HIDE' suggests that carrying extra weight is as substantial and unavoidable as handling cement, reinforcing the brand's fitness message to confront physical reality.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 54,
+    "generatedNote": "The image presents a surreal metaphor where reading a book transforms the reader into an adventurer diving into a vibrant cityscape. The wooden floor merges with a rainy urban night, suggesting that literature is not a static activity but an immersive journey. The figure holds a grappling hook, emphasizing active exploration and discovery within the narrative world. This visual aligns with the text 'Where will yours take you?', framing books as portals to new experiences and imagination.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 55,
+    "generatedNote": "The image features a sofa constructed entirely from butter crackers, surrounded by crumbs and a vacuum cleaner nozzle. The visual metaphor plays on the text 'crumb-sucker,' suggesting that because the furniture is made of crackers, it constantly sheds crumbs. The phrase 'Get your sofa back' humorously implies restoring the sofa to its original form or simply cleaning off the debris. This absurdity serves as a witty advertisement for Vorwerk vacuums, highlighting their ability to clean even the most literal and messy crumbs through visual puns.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 56,
+    "generatedNote": "The image uses a visual metaphor of two identical figures throwing stones to represent the delivery of news. The dynamic, aggressive pose suggests force and speed, which aligns with the text 'Updated every second.' This juxtaposition implies that information is thrown at the viewer constantly and rapidly, playing on the idiom 'stone thrower' while emphasizing the immediacy of digital updates.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 57,
+    "generatedNote": "The visual metaphor juxtaposes a soldier's weapon and uniform with a cheerful yellow smiley face, creating an ironic contrast between military aggression and happiness. This subversion suggests that war is absurd or that soldiers are complicit in violence under a guise of joy. The 'NO WAR' text on the belt reinforces this anti-militarist message, using humor to critique militarism and advocate for peace.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 58,
+    "generatedNote": "The image depicts a giant human figure walking a smartphone on a leash, titled 'Mascota' (Pet). This visual metaphor illustrates the deep emotional attachment and companionship humans feel towards their mobile devices. By treating the phone as a pet, the artist suggests that smartphones have become essential extensions of our identity and daily lives, requiring constant attention and care. It highlights the symbiotic relationship where technology is no longer just a tool but a cherished companion we walk alongside us everywhere.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 59,
+    "generatedNote": "A cartoon depicts a knight representing the UK, identifiable by his St George's Cross shield, struggling against a massive red monster labeled 'EU'. The monster appears chaotic and overwhelming, with tangled red tendrils symbolizing 'red tape' or excessive bureaucracy. The knight looks exhausted, sweating, and has kicked off his boot, suggesting he is out of his depth. This visual metaphor illustrates the UK's struggle to navigate the complex and burdensome regulations imposed by the European Union in 2012.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 60,
+    "generatedNote": "The image depicts a figure resembling a circus ringmaster ('Domador') sitting on a drum, holding a smartphone alongside a flaming object. By juxtaposing the traditional symbol of control (the whip) with a modern device, the image metaphorically suggests that smartphones have become the new tool for dominating human attention. The fire and smoke imply that this 'taming' process is destructive, representing digital burnout or the dangerous nature of technological addiction.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 61,
+    "generatedNote": "The image uses an hourglass to symbolize the finite nature of time in the face of climate change. The top chamber features melting icebergs, representing the environmental crisis, while the bottom holds a cityscape, signifying human society. Water flows from the melting ice into the city, visually equating the depletion of resources with the slipping away of seconds. The text 'we are running out of time' clarifies that the hourglass represents the critical deadline for action against global warming.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 62,
+    "generatedNote": "The image depicts a turtle with a convoluted human brain serving as its shell. This visual metaphor symbolizes 'slow thinking' or deliberate cognitive processing, contrasting rapid instinctual reactions with thoughtful, perhaps slower, intellectual engagement. It suggests that intelligence involves patience and deep consideration rather than speed.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 63,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 64,
+    "generatedNote": "The cartoon depicts an inverted figure with a halo, resembling a fallen saint or angel, whose wings are composed entirely of banknotes. He is falling backwards in panic. This visual metaphor suggests that despite appearing virtuous or divinely protected (the halo), the entity represented is crashing due to its reliance on money or financial instability. In the context of Latvia in 2013, it likely critiques the Latvian economy or banking sector during the financial crisis, implying that their perceived safety was an illusion built on fragile financial foundations.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 65,
+    "generatedNote": "The image depicts three anthropomorphized missiles adorned with Norwegian flags, displaying sad expressions. Green leaves sprout from their tips, symbolizing life and growth emerging from weapons of war. This visual metaphor suggests a transition from conflict to peace, implying that military power is being transformed into something organic and benevolent. The title 'Norway for peace' reinforces this interpretation, likely reflecting Norway's commitment to non-violence or international peacekeeping.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 66,
+    "generatedNote": "The image depicts a woman standing inside a flower pot, being 'watered' by a blue canister that dispenses hearts instead of water. This visual metaphor illustrates the concept of emotional nourishment, suggesting that love and affection are vital nutrients that allow an individual to flourish and feel happiness. By portraying the woman as a plant in need of care, the cartoon conveys that receiving romantic attention makes her spirit thrive and radiates joy.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 67,
+    "generatedNote": "The image portrays a figure whose head is encased in a chaotic arrangement of wooden planks fastened with bolts. This visual metaphor suggests intellectual confinement, censorship, or a mind burdened by rigid structures and lack of freedom.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 68,
+    "generatedNote": "The image depicts a human figure viewed from behind, riddled with numerous pins and swords embedded in the skin. This visual metaphor likely represents physical pain, emotional suffering, or the burden of trauma. The pins suggest being trapped or stuck, while the swords imply violence or aggression. Together, they symbolize the accumulation of hardships or the internalization of external violence.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 69,
+    "generatedNote": "The image portrays a screaming face emerging from a dark opening in a tiled wall, serving as a visceral metaphor for terror. The contorted expression and open mouth universalize the emotion of 'Fear!', transforming an abstract psychological state into a tangible, physical reaction. The stark contrast between the pale skin and the dark void emphasizes the overwhelming nature of the panic depicted.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 70,
+    "generatedNote": "The image employs a visual metaphor for migration and economic disparity. A destitute man scrapes blue paint from a torn poster labeled 'EUROPE' adhered to a wall. This suggests that Europe is perceived as a superficial resource or opportunity that can be mined for small gains by the poor, yet it is inherently unstable and decaying. The act of scraping highlights desperation and the extraction of value from a crumbling system, contrasting the idealized symbol with the harsh reality of survival.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 71,
+    "generatedNote": "This cartoon depicts a financial crash graph and rain as metaphors for economic loss, with a character holding a cloud-umbrella shouting 'Enough with allegories!' The image critiques the overuse of symbolic language—like charts and weather imagery—to explain financial hardship, suggesting that audiences are weary of indirect representations.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 72,
+    "generatedNote": "The image depicts a life preserver suspended above a heavy anvil, connected by a thick rope. This visual metaphor implies that economic rescue is not a buoyant aid but rather a heavy burden or weight. The text 'El rescate segun lo entiende el poder economico' clarifies that the concept of rescue defined by economic power involves significant structural heaviness or cost, contrasting with the traditional, light symbolism of safety.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 73,
+    "generatedNote": "The cartoon uses parallel tracks to represent polling trends in Malta's 2013 election. A Labour Party figure slides down a red track confidently and happily, symbolizing a comfortable lead or victory predicted by 'THE POLLS...'. Conversely, a Nationalist Party figure is depicted upside down and struggling on a blue track, representing their losing position. This visual metaphor contrasts the two parties' fortunes as perceived through the lens of polling data, highlighting the significant disparity in support levels at that time.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 74,
+    "generatedNote": "The image uses a chessboard to visualize global power imbalances. White pieces represent high-tech, developed nations with military and industrial dominance (nuclear symbols, futuristic soldiers). Black pieces symbolize the Third World or developing nations, depicted as impoverished, subservient, and powerless figures bowing down. The metaphor suggests that international relations are a game where powerful nations dictate terms to weaker ones who have no agency.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 75,
+    "generatedNote": "The image depicts a European Central Bank safe where the top section is melting like cheese while the base remains solid metal. This visual metaphor suggests that during the 2011 Euro crisis, the ECB's policies or the Eurozone economy were collapsing or losing stability ('melting away'), potentially threatening the integrity of the financial system despite its underlying structure remaining intact.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 77,
+    "generatedNote": "The image depicts a circular train track lined with large bombs bearing national flags like the USA, Russia, and China. A skeletal figure is chained to the front, pushing the train forward. This visual metaphor illustrates humanity ('Mankind') as a zombie-like entity trapped in an endless cycle of war and destruction driven by global powers. The circular arrangement emphasizes the repetitive, unbreakable nature of this conflict loop.",
+    "confidenceScore": 1.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 79,
+    "generatedNote": "The image portrays a cityscape where skyscrapers are covered in television screens and topped with satellite dishes, creating a 'TV nation.' This visual metaphor suggests that society is entirely consumed by media consumption. The accompanying text clarifies that this saturation represents government control over public minds through mass media manipulation.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 80,
+    "generatedNote": "This illustration depicts empty shopping carts lined up like an army or on a conveyor belt, metaphorically framing consumerism as an aggressive 'offensive.' The title and caption emphasize the 'all-consuming drive,' suggesting that modern consumption is a relentless, insatiable force that depletes resources (empty baskets) and encroaches upon natural spaces. It critiques the mechanical, unstoppable nature of our appetite for goods.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 81,
+    "generatedNote": "The artwork depicts a rhinoceros head symbolizing Somalia. A white dove with an olive branch rests on its horn, representing peace and reconciliation. The horn is segmented into colorful patches, suggesting the unification of diverse regions or factions. Birds perched on the back reinforce themes of harmony. Collectively, these visual metaphors convey hope for stability and peaceful coexistence within the nation.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 82,
+    "generatedNote": "The cartoon depicts a figure labeled 'PRESS' trapped in a deep pit, holding a rope attached to a flying camera/mic. The title 'Free press' creates irony. The visual metaphor suggests that the media is not truly free but rather entangled, censored, or manipulated, contradicting the label. The hole represents a lack of freedom or censorship.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 83,
+    "generatedNote": "This painting reimagines a classical revolutionary scene where a Blackberry is held aloft like a torch, symbolizing technology as the guiding force for modern movements. The title 'Blackberry guiando al pueblo' implies smartphones have become the new tools of mobilization and information dissemination, replacing traditional weapons or symbols amidst scenes of chaos and destruction.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 84,
+    "generatedNote": "This artwork features a hand gripping a blue razor blade branded with the Visa logo. By combining a financial payment symbol with a sharp cutting tool, the metaphor suggests the inherent risks, potential for harm, or 'sharp' edge associated with credit card usage and debt.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 86,
+    "generatedNote": "This surrealist illustration features a baguette flying through the sky like an airplane, trailing slices of bread as contrails. The visual metaphor substitutes a mechanical aircraft with a loaf of bread, merging the concepts of flight and food in a whimsical, dreamlike context. It reflects the cartoon movement's tendency to use absurdity and unexpected juxtapositions to create humor or surreal imagery, transforming a mundane object into a fantastical vehicle.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 87,
+    "generatedNote": "The figure, a hybrid with a lion's mane and tail lying on a branch, represents the journalist ('the messenger') above scattered equipment. This illustrates the theme 'kill the messenger,' symbolizing how journalists are targeted, silenced, or discarded, leaving their tools behind as they face isolation or danger.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 88,
+    "generatedNote": "The illustration depicts a man pushing a coffin in a wheelbarrow along a path, observed by figures behind a fence. This visual metaphor likely satirizes the casual treatment of death or heavy burdens, suggesting that solemn responsibilities are being handled with indifference or absurdity. It could also represent 'burying' a political issue or legacy in an unconventional manner.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 89,
+    "generatedNote": "The illustration features a stout figure wearing a shirt with EU stars, holding up pants patterned with national flags that are too small for his expanding frame. This visual metaphor represents the 2004 enlargement of the European Union. The 'overweight' character suggests that the union has become too large or heavy to fit comfortably within its existing boundaries, humorously highlighting the strain and complexity of integrating ten new member states simultaneously.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 91,
+    "generatedNote": "The artwork depicts a baseball constructed entirely from dense urban buildings, with a large bite taken out to reveal lush green grass inside. This visual metaphor critiques urban sprawl and the consumption of nature by city development. The title 'El ultimo bocado' (The last bite) suggests that this represents the final remnants of natural environment being consumed or swallowed by an expanding concrete jungle.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 92,
+    "generatedNote": "The illustration shows a shadowed, monstrous figure raising a sword high. This visual metaphor interprets 'Reason and Sanity' as aggressive tools or defenses. The figure's distorted face suggests that sanity is a struggle against inner demons, requiring the sharp, violent application of reason to maintain control over one's chaotic nature.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 93,
+    "generatedNote": "The cartoon depicts a rolling pin flattening a map of Europe, revealing a dense layer of people and skulls beneath an empty surface. The text 'EUROPE'S CRÈME DE LA CRAM' puns on 'crème de la crème,' implying that Europe is not the elite continent but rather overcrowded ('cram') with migrants and associated dangers. This visual metaphor critiques migration policies and population density issues in Europe, suggesting a shift from quality to quantity or danger.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 94,
+    "generatedNote": "The image depicts censorship using large scissors positioned in a dark void beneath a newspaper boat floating on the surface. The black background symbolizes silence or the absence of information. The newspaper represents the fragile free press. The looming scissors suggest censorship is a powerful, threatening force ready to cut away news and truth, highlighting the vulnerability of journalism against suppression.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 95,
+    "generatedNote": "The artwork portrays an elderly man crouching defensively on a bench, wielding his cane against a shadowy Grim Reaper looming below. This visual metaphor represents the struggle between life and death. The title 'Las ganas de vivir' (The desire to live) underscores the theme of resilience and the active will to survive against the inevitable approach of mortality.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 96,
+    "generatedNote": "This advertisement replaces an octopus's tentacles with car tires to create a visual metaphor for 'gripping performance.' Octopuses are renowned for their ability to grip surfaces tightly. By substituting these appendages with tires, the image equates biological gripping with mechanical traction. The intended meaning is that Toyo tires offer superior control and hold on the road, mimicking the octopus's natural strength and versatility in maintaining a firm connection to its environment.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 97,
+    "generatedNote": "This advertisement features a surreal composite where a lush jungle landscape fills the iris of a human eye. The text 'Keep an eye on your surroundings' anchors this metaphor. It implies that the Land Rover Discovery 4's 5-camera surround system extends the driver's natural vision, allowing them to perceive their environment with heightened awareness and safety, effectively turning the vehicle into a vigilant observer capable of navigating complex terrains.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 98,
+    "generatedNote": "This image employs a visual metaphor where Ethernet cables are twisted and knotted to resemble barbed wire. Set against a dark, ominous background, this arrangement symbolizes a defensive barrier. The 'barbs' are the cable connectors, suggesting that connection points are fortified. The intended meaning is that Labris Networks provides robust protection for digital infrastructure, acting as an impenetrable fence against cyber threats and unauthorized access.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 99,
+    "generatedNote": "The image depicts a man with a book titled 'El Camino' (The Way) replacing his head, suggesting knowledge or dogma has become his identity. The title 'La ilusión de ser libre' implies that this burden is mistaken for freedom. The slumped posture reinforces the idea of exhaustion under the weight of intellectual or ideological constraints, critiquing how prescribed paths can enslave rather than liberate.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 100,
+    "generatedNote": "Angela Merkel is depicted as a crowned queen wearing a blue cape with EU stars, symbolizing Germany's dominant role in Europe. Silvio Berlusconi appears as a jester pulling the heavy train of this cape. The metaphor suggests that Italy (Berlusconi) struggles to manage the burden of the European Union, portrayed as a heavy entity, while Germany stands above as the serious leader during the 2012 debt crisis.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 77,
+    "generatedNote": "The image shows Mankind chained to a circular train of giant bombs adorned with national flags, including those of major powers like the USA and China. This visual metaphor represents how global nations are locked in a 'vicious circle' of war and destruction. The cyclical motion suggests an inescapable cycle where these powers' aggressive or competitive actions reinforce each other, trapping humanity in a state of perpetual conflict rather than allowing for resolution.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 79,
+    "generatedNote": "The cartoon depicts a cityscape where one building is saturated with television sets and antennas, contrasting it with a factory emitting smoke. This visual metaphor represents the overwhelming presence of mass media in modern society, termed 'TV nation.' The caption explains that governments utilize this media saturation to control public opinion. Consequently, the image suggests that television functions as a tool for political manipulation, acting as an invisible force that permeates and controls the minds of citizens, similar to how industrial smoke pollutes the physical environment.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 80,
+    "generatedNote": "The image visualizes consumerism as a military 'offensive,' using empty shopping carts arranged like railway tracks to symbolize a mechanized, relentless advance. Positioned between a vibrant natural habitat with wildlife and an urban road, the carts suggest a force encroaching upon the environment. This metaphor critiques the all-consuming drive to consume, portraying it not as a benign activity but as an aggressive, unstoppable machinery that displaces nature and dominates the landscape.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 81,
+    "generatedNote": "This artwork depicts a rhinoceros whose horn is stylized as a map of Somalia, topped by a white dove holding an olive branch. The visual metaphor equates the animal's distinctive horn with the geography of the Horn of Africa to symbolize peace in the region. By placing the universal symbol of peace atop the rhino, the artist suggests a desire for stability and harmony amidst the historical conflicts associated with Somalia.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 82,
+    "generatedNote": "The cartoon depicts a figure labeled 'PRESS' digging a hole while holding a long, wavy line connected to a small figure in the air. This visual metaphor likens journalism to fishing for information or truth. The deep hole represents the difficult environment or the depth of research required, while the long, taut line suggests the elusive nature of obtaining accurate news or the distance between the press and the source of truth. The title 'Free press' implies that without freedom, this process is arduous and the connection to reality remains strained and distant.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 83,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 84,
+    "generatedNote": "The image depicts a hand holding a razor blade labeled 'VISA', creating a stark visual metaphor. By juxtaposing the sharp, lethal nature of a razor with the credit card brand, the artwork suggests that using credit cards is akin to self-harm or carries inherent dangers. It critiques consumer culture, implying that the ease of financial transactions masks destructive consequences like debt.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 86,
+    "generatedNote": "This image presents a surreal metaphor where an airplane is constructed entirely from bread, trailing breadcrumbs as it soars through the sky. This visual juxtaposition transforms a mundane food staple into a vehicle of travel, suggesting themes of lightness and whimsy. By contrasting essential sustenance with modern aviation, the artwork creates a dreamlike narrative that invites viewers to question the materiality of objects and the nature of journeys, characteristic of the surrealist cartoon movement.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 87,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 88,
+    "generatedNote": "The image depicts a man pushing a large car radiator mounted on a handcart, while a bystander watches in confusion from behind a fence. This visual metaphor likely satirizes **inefficient labor** or **overconfidence**, depicting an attempt to transport a heavy, complex object using inadequate means. It suggests the absurdity of trying to handle a significant burden (symbolized by the radiator) through impractical methods, highlighting the futility of such effort.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 89,
+    "generatedNote": "The image depicts a caricature of an overweight man wearing a shirt with EU stars and trousers covered in national flags that are bursting at the seams. This visual metaphor represents the European Union's enlargement process, specifically the addition of ten new member states in 2004. The bursting trousers symbolize the strain or pressure placed on the EU structure as it expands, suggesting that the organization is becoming too large to manage effectively or is reaching its physical limits.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 91,
+    "generatedNote": "The image depicts a sphere resembling a planet, bisected into two contrasting halves: one side is vibrant green vegetation, while the other is grey rubble or urban decay. Titled 'El ultimo bocado' (The last bite), the artwork metaphorically represents environmental degradation or scarcity in Cuba and Mexico (2011). It visualizes the conflict between nature and destruction, suggesting that only the 'last bite' of natural resources remains amidst the encroaching ruins.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 92,
+    "generatedNote": "The image features a skeletal, zombie-like figure wielding a large machete, poised for violence. The title 'La razon y la cordura' (Reason and Sanity) frames this visual as a metaphor for the loss of mental clarity or political sanity. The undead appearance symbolizes madness or a state controlled by irrational forces, likely critiquing social or political instability in Cuba and Mexico during 2013. The figure represents the consequences of abandoning reason and sanity, depicted here as violent and destructive.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 93,
+    "generatedNote": "The cartoon satirizes immigration by depicting a rolling pin flattening a block of cheese shaped like Europe, filled with faces. It plays on Malta's nickname as the 'cheese factory' and puns 'Crème de la cram' on 'Crème de la crème.' The visual metaphor suggests that Europe is becoming a 'crush' or mass of people due to the influx of immigrants, implying overcrowding and the homogenization of nations into a uniform paste.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 94,
+    "generatedNote": "The image illustrates a visual metaphor for 'La censura' (Censorship). A pair of scissors, representing the act of cutting text or information, is submerged underwater in a black void, with bubbles rising from its blades. Above the surface floats a newspaper containing political text. The visual suggests that censorship is a submerged, pervasive force in these regions, effectively silencing ideas (represented by bubbles) while the media struggles to float above the surface of this dark environment.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 95,
+    "generatedNote": "The image portrays an elderly, frail man sitting on a park bench, clutching a cane for support as he faces the Grim Reaper, depicted as a dark figure with a scythe at his feet. Titled 'Las ganas de vivir' (The desire to live), the artwork uses this confrontation to symbolize the human struggle against mortality. The man's precarious posture and grip on his cane represent his desperate attempt to maintain life and dignity in the face of inevitable death, highlighting the tension between the will to survive and the encroaching shadow of the end.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 96,
+    "generatedNote": "The image features an octopus with car tires replacing its suction cups, creating a visual metaphor for superior traction. Just as an octopus grips surfaces with its tentacles, these Toyo tires are implied to offer exceptional 'gripping performance,' linking the animal's natural strength to automotive grip.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 97,
+    "generatedNote": "The visual metaphor equates the car's safety technology to human vision. A realistic eye is depicted, but its iris and pupil are replaced by a vibrant forest scene, symbolizing the '5 Camera Surround-System.' This suggests that the vehicle grants the driver enhanced awareness and depth perception, allowing them to 'keep an eye on their surroundings' with the clarity of nature itself.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 98,
+    "generatedNote": "The image depicts blue Ethernet cables twisted together to resemble barbed wire, serving as a visual metaphor for network security. This imagery equates digital connectivity with physical barriers, suggesting that Labris Networks' technology creates an impenetrable defense against cyber threats. The 'barbs' on the cables symbolize protection and restriction, implying that unauthorized access is blocked just as one would be by a traditional fence.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 99,
+    "generatedNote": "The cartoon depicts a man with a book labeled 'ESCLAVO' (Slave) protruding from his head, illustrating the title 'La ilusión de ser libre.' The metaphor suggests that despite believing they are free thinkers, individuals can be intellectually enslaved by dogma or ideology. The figure's posture implies marching forward into this self-imposed bondage, highlighting the irony of mistaking ideological conformity for personal liberty.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 100,
+    "generatedNote": "The cartoon depicts Angela Merkel as a crowned queen walking on a robe patterned with the European Union flag, while a figure dressed as a Swiss jester pulls the fabric from behind. This visual metaphor suggests Switzerland is attempting to drag or influence German leadership and EU policies along its own path, highlighting a dynamic where Swiss interests actively pull Germany into specific political directions.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 101,
+    "generatedNote": "The infographic uses beer glasses filled to varying levels as a visual metaphor for the percentage of heavy drinkers in different age groups. The liquid height corresponds directly to the data: the glass for 16-24 year olds is filled highest at 27%, while the glass for those 65 and over is nearly empty at 3%. This effectively illustrates the decline in heavy drinking behavior as age increases, making the statistical trend visually intuitive.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 102,
+    "generatedNote": "The image contrasts three simple daisies with intricate paisley patterns. In the context of 'Immigration,' this juxtaposition symbolizes the transition from a simple, individual existence to a complex, patterned new culture. The falling petal suggests the fragility or change inherent in this migration process.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 103,
+    "generatedNote": "This artwork titled 'Capitalism' depicts a pair of feet in shoes standing on two cupped hands. The visual metaphor suggests that the wealthy or upper class (represented by the shoes) stand upon the labor and support of the working class (represented by the hands). It critiques the economic structure where prosperity for some is built directly on the backs of others, highlighting the burden placed on the workforce to sustain the elite.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 104,
+    "generatedNote": "This illustration features a recursive arrangement of scissors, where larger blades hold smaller pairs that mimic the same structure. The title 'El ajuste infinito' translates to 'The infinite adjustment.' This visual metaphor critiques endless cycles of bureaucracy or economic austerity measures, suggesting that attempts to 'cut costs' or make adjustments often lead to further, never-ending reductions without achieving a final solution.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 105,
+    "generatedNote": "The image uses a Jenga tower with animal illustrations to represent biodiversity. Removing blocks symbolizes human activities causing species loss and ecosystem destabilization. Unlike a house of cards, which implies inevitable collapse, the Jenga metaphor suggests agency: we can stop removing blocks and restore balance. It highlights that while nature is fragile and relies on careful management, it possesses resilience if humans choose to intervene positively before total collapse occurs.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 106,
+    "generatedNote": "The illustration merges the biblical narrative of Noah's Ark with modern computing. An elderly figure, presumably Noah, types on a keyboard connected to a monitor labeled 'NOAH,' from which animals emerge onto an ark ramp. This visual metaphor suggests that digital technology serves as a new vessel for preservation—perhaps of data or life itself—replacing the traditional flood narrative with a technological solution for survival.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 107,
+    "generatedNote": "The image portrays a solitary musician illuminated by a spotlight against a dark void, flanked by a red curtain. This visual metaphor emphasizes the isolation and vulnerability of artistic expression. The stark lighting isolates the performer from the surrounding darkness, suggesting that creativity is an intense, focused act that emerges from silence or obscurity. The vibrant red background adds theatrical passion, underscoring the emotional weight of performance.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 108,
+    "generatedNote": "The image depicts Cupid, the god of love, aiming a bow while carrying a quiver filled with arrows labeled with barcodes. This visual metaphor equates romantic desire with consumerism. By replacing traditional arrowheads with commercial symbols, the artwork suggests that modern affection is commodified, implying that 'love' in contemporary society is driven by purchasing power and material goods rather than pure emotion.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 109,
+    "generatedNote": "This illustration depicts three Catholic clergy figures with obscured faces, representing a hierarchy of guilt within the church. Titled 'Pedophilia and Complicity,' it critiques the concealment of abuse crimes by religious leaders. The angel represents innocence confronting this systemic corruption, highlighting how authority figures hide behind their positions while victims remain exposed.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 110,
+    "generatedNote": "The cartoon features a figure with a Facebook logo head and staff standing over a flock of sheep. This metaphor portrays Facebook as a shepherd controlling its users, depicted as sheep. It critiques the platform's role in manipulating public opinion and fostering herd mentality among its audience.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 101,
+    "generatedNote": "The infographic employs beer glasses filled with liquid as a visual metaphor to represent statistical data on heavy alcohol consumption across different age groups. The volume of liquid in each glass corresponds directly to the percentage of individuals who drank very heavily at least once in the last week. This choice of imagery immediately contextualizes the statistics for an audience familiar with drinking habits, making the comparison between younger and older demographics intuitive and engaging without relying solely on abstract numerical bars.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 102,
+    "generatedNote": "The artwork juxtaposes simple, naturalistic daisies on the left against intricate, paisley-like floral patterns on the right. Titled 'Immigration,' this visual metaphor likely represents the transition from a familiar, rooted past to a complex, unfamiliar new environment. The straight stems of the first flowers suggest stability and origin, while the curving, winding lines of the second group imply the difficult, adaptive journey of migration and adaptation in a foreign land. The falling petal further emphasizes themes of loss and departure accompanying this shift.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 103,
+    "generatedNote": "The image depicts a surreal composition where bare feet grip and support a pair of shoes from below, juxtaposed against legs in trousers. Titled 'Capitalism', this visual metaphor suggests that economic structures or wealth rest upon the labor of the working class. The bare feet represent the foundation or burden holding up the system, implying that capitalism is built on the support of workers.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 104,
+    "generatedNote": "The image features two crossed blades lined with rows of smaller scissors, resembling serrated edges. Titled 'El ajuste infinito' (The infinite adjustment), the visual metaphor suggests a commentary on endless tweaking or continuous modification. The nested arrangement of cutting tools implies a recursive process, potentially critiquing systems that require perpetual fine-tuning rather than final resolution, such as bureaucratic policies or software updates.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 105,
+    "generatedNote": "The image depicts a Jenga tower where blocks feature biodiversity illustrations, serving as a metaphor for human impact on ecosystems. The act of removing a block represents environmental degradation or species loss. The precarious stability of the tower symbolizes how fragile ecological balance becomes as human extraction increases, bringing society closer to a catastrophic collapse. Unlike games that build from nothing, this metaphor highlights that we start with a functional system but risk destroying it through our actions.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 106,
+    "generatedNote": "The image satirically reimagines Noah's Ark as a computer workstation, suggesting that technology has replaced traditional salvation. An elderly figure resembling Noah sits at a desk, typing on a keyboard while facing a monitor labeled 'NOAH,' which reflects the animals inside. Various animals are climbing up a wooden ramp toward the screen. This visual metaphor implies that in the modern era, digital platforms serve as the new ark for preserving information and humanity.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 107,
+    "generatedNote": "The spotlight isolates the musician, creating a visual metaphor for the solitary nature of artistic expression. Amidst the darkness and the red curtain's barrier, the figure represents a moment of pure focus and creation. The light acts as a lens on his internal world, suggesting that performance is not just about an audience, but about the profound, concentrated act of bringing sound into existence.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 108,
+    "generatedNote": "The image portrays Cupid, the god of love, aiming a bow where the arrows feature numerical codes resembling barcodes. Titled 'Amor y consumo' (Love and Consumption), this visual metaphor critiques the intersection of romance and capitalism. By substituting traditional love darts with symbols of commerce and tracking, the artwork implies that love is being commodified, quantified, or treated as a product to be consumed.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 109,
+    "generatedNote": "The image presents a visual metaphor for institutional complicity in religious pedophilia. Three figures representing clergy, stacked vertically to imply hierarchy, cover their faces with their hands, symbolizing shame, guilt, and an attempt to hide their involvement. To the left, a small cherub points accusingly at them, likely representing the victims (children) or divine judgment witnessing their moral blindness. The title 'Pedofilia y complicidad' explicitly frames the scene as a critique of religious leaders' collective failure and concealment of abuse.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 110,
+    "generatedNote": "The image depicts a visual metaphor where a faceless shepherd leads a massive flock of sheep. This represents political or social leadership, suggesting an anonymous authority figure guiding or controlling the masses (the sheep). The contrast highlights themes of herd mentality and the detachment between leaders and their followers.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 111,
+    "generatedNote": "The image features a military combat boot with a metal grate resembling prison bars on its sole. This visual metaphor symbolizes confinement, imprisonment, or being trapped within a restrictive system. It suggests that the wearer is incarcerated or restricted in their movement, possibly alluding to political imprisonment or the harsh conditions of military service.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 112,
+    "generatedNote": "The image depicts a stylized man walking alongside a large, upward-curving arrow and a rising line graph. This visual metaphor merges human agency with data visualization to represent economic growth, business success, or positive financial trends. The figure's confident stride and upward-pointing gesture suggest leadership, optimism, and active participation in driving prosperity. It personifies the abstract concept of 'upward momentum,' implying that human effort is integral to achieving financial gains or recovering from a downturn.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 113,
+    "generatedNote": "This cartoon uses a sunrise metaphor for Barack Obama, representing hope and a new era in the 2008 US election. The dark storm cloud on the right symbolizes the 'Bushdom' administration fading away. The cheering crowd below illustrates public support for this transition from political darkness to light.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 114,
+    "generatedNote": "The artwork features a man standing next to a bicycle where the front wheel is replaced by a large clock face. This visual metaphor equates the passage of time with the mechanics of life's journey, suggesting that time is the driving force behind existence. The surreal substitution implies a contemplation on mortality and how we measure our progress through the relentless ticking of the clock.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 115,
+    "generatedNote": "This image replaces a bullet tip with a fountain pen nib, visually equating signatures with bullets. The metaphor implies that written protests carry the same impact as lethal force. For Amnesty International's death penalty campaign, it suggests that collective signatures are a powerful weapon capable of stopping executions, elevating peaceful action to the level of violence.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 116,
+    "generatedNote": "The binoculars serve as a direct visual metaphor for searching and discovery, aligning with the 'Pubfinder' concept. They represent the tool used to scout out locations globally where Guinness is served. The imagery suggests that finding a pub is an active quest or adventure, transforming the mundane task of location-finding into something more engaging and exploratory, effectively communicating the brand's global presence and utility.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 117,
+    "generatedNote": "The ad overlays vertical text bars on a burglar breaking into an alley, visually treating descriptive information like data or barcodes. This metaphor suggests that text descriptions are the key 'fingerprint' needed to identify suspects. It reinforces the campaign's message that providing textual details via SMS helps law enforcement catch criminals, turning anonymous witness tips into actionable intelligence.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 118,
+    "generatedNote": "The white road markings are spaced to resemble a pair of eyes, creating a visual metaphor where the road or car appears to be watching the driver. This connects directly to the 'Audi fatigue detector' text, implying that the system monitors for drowsiness. The message 'Wake up' serves as a call to action for the driver to remain alert and avoid accidents caused by fatigue.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 119,
+    "generatedNote": "This image uses a visual metaphor where plastic spoons are arranged to resemble sea fan corals on the ocean floor. By mimicking natural marine life with everyday trash, it illustrates how pervasive plastic pollution has become in our oceans. The text '70% of plastic ends up in the sea' reinforces that this 'coral reef' is actually a graveyard for waste, urging viewers to recognize the scale of environmental damage and take action to protect marine ecosystems from choking on human debris.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 120,
+    "generatedNote": "Fairy tale characters are arranged in a wave-like formation against a black background. This visual metaphor equates the collection of stories with sound waves, implying that these narratives are available as audio content. It creatively links the visual imagery of classic literature to the advertised product: audiobooks on Submarino.com.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 121,
+    "generatedNote": "The image presents a petition form featuring a thermometer graphic. On the left, the form is blank with low temperature; on the right, filled with red signatures, the 'mercury' rises. The visual metaphor equates the red ink of signatures to rising mercury in a thermometer. This creates an associative link between public support (signatures) and the concept of heat/temperature, using color psychology (red = hot) to visually represent the issue of global warming through the act of signing.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 122,
+    "generatedNote": "A man climbs a ladder to reach a giant eye inside a triangle above an industrial landscape. This metaphor evokes themes of surveillance and the feeling of being watched by an unseen, perhaps omniscient, entity. The pyramid shape suggests authority or a higher power observing human existence from a detached, elevated position.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 123,
+    "generatedNote": "The image depicts a surreal scene where an antique clothes iron floats in calm water alongside icebergs. This visual metaphor juxtaposes a domestic heating tool with cold natural elements, creating a dreamlike impossibility. It suggests a blending of disparate realities, characteristic of surrealist art, inviting viewers to question the boundaries between everyday objects and nature.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 124,
+    "generatedNote": "The cartoon depicts Barack Obama decapitating one head of a multi-headed hydra composed of terrorist figures, symbolizing Osama Bin Laden and his network. This visual metaphor draws on the myth of the Lernaean Hydra, which regenerates heads when cut off. It implies that eliminating a single leader does not eradicate the underlying threat; new leaders or threats inevitably emerge to replace the fallen ones, suggesting an endless cycle of conflict where one victory is insufficient.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 125,
+    "generatedNote": "The image depicts a visual metaphor for verbal violence. On the right, a large figure screams aggressively, while an arrow pierces an arm on the left, causing blood. The arrow represents a harsh word or insult fired from the speaker's mouth. This equates verbal abuse with physical attack, illustrating how language can be weaponized to inflict pain and injury on others.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 111,
+    "generatedNote": "The image depicts a military boot with prison bars on its sole, creating a visual metaphor for confinement and restricted freedom of movement. This juxtaposition suggests that the soldier is imprisoned or trapped, symbolizing a lack of liberty within a military context.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 112,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 113,
+    "generatedNote": "The cartoon employs a sunrise metaphor to depict Barack Obama's 2008 campaign as a hopeful new beginning for the USA. Conversely, George W. Bush is represented by dark, ominous clouds on the right, symbolizing his administration ('Bushdom') as an era of gloom and negativity that is evaporating. The cheering crowd holding 'Obama 2008' flags reinforces the public's enthusiastic support, framing Obama's rise to power as a transition from darkness to light.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 114,
+    "generatedNote": "This surreal painting uses a headless figure and a bicycle with a clock-wheel front tire to metaphorically represent stagnation and the loss of identity. The missing head signifies anonymity or a lack of direction, rendering the figure unable to ride the bicycle—a symbol of freedom and movement. Instead, the clock face acts as an anchor, tethering the figure to time and suggesting he is held fast in a specific moment rather than moving forward. The distant ship further emphasizes themes of being stranded or unable to embark on a new journey.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 115,
+    "generatedNote": "The advertisement features a golden bullet casing against a dark background, visually representing lethal force. The text 'Signatures can be as powerful as bullets' creates a direct metaphor comparing the collective impact of signing petitions to the violence of a firearm. This implies that organized public action and political will are potent enough to challenge or end the death penalty, effectively equating civic engagement with physical power.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 116,
+    "generatedNote": "The visual metaphor equates Guinness's 'Pubfinder' service with binoculars, implying that the brand acts as an optical aid for locating local pubs. Just as binoculars help users spot distant objects or navigate their surroundings, this tool helps consumers discover and find specific drinking establishments nearby.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 117,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 118,
+    "generatedNote": "This advertisement employs a minimalist visual metaphor where two white horizontal lines on a dark asphalt background represent a pair of eyes. The lines suggest a face, specifically one that is closed-eyed or dazed, implying the driver is asleep or fatigued. The text 'Audi fatigue detector. Wake up.' reinforces this interpretation, indicating that the car's safety system has detected the driver's lack of alertness. The metaphor effectively communicates the technology's function: monitoring the driver's state and issuing warnings to prevent accidents caused by tiredness.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 119,
+    "generatedNote": "The image employs a morphological metaphor, arranging discarded plastic spoons to mimic the structure of fan coral underwater. By visually equating human waste with a vital marine ecosystem component, the campaign illustrates how plastic pollution is not merely litter but is actively replacing natural habitats. This 'coral' of trash underscores the pervasive nature of ocean debris and its threat to biodiversity, urging viewers to recognize the scale of the problem and take action through donation.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 120,
+    "generatedNote": "The image displays a lineup of whimsical fairy tale characters and objects arranged to form the letter 'S'. This visual metaphor serves a dual purpose: it represents the brand name 'Submarino' while simultaneously alluding to the text prompt, 'Would you like to hear a story?'. By personifying narrative elements into a cohesive shape, the advertisement suggests that Submarino's audiobook service offers a comprehensive and magical collection of tales.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 121,
+    "generatedNote": "The image employs a visual metaphor where red ink signatures on a petition mimic the liquid in a thermometer, linking human action to rising global temperatures. By filling the lined paper with signatures that match the color and function of the thermometer's fluid, the 'Thermo Petition' suggests that collective participation is both a response to and a measure of the environmental crisis.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 122,
+    "generatedNote": "A solitary figure climbs a ladder toward a large, luminous eye set within a geometric frame at the image's apex. This visual metaphor represents the arduous journey toward insight, enlightenment, or truth. The upward ascent symbolizes the effort required to achieve understanding, while the eye serves as the focal point of perception or consciousness that the seeker strives to reach against a hazy, atmospheric backdrop.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 123,
+    "generatedNote": "The image depicts a clothes iron floating in icy water, creating a visual metaphor for emotional coldness or stagnation. Just as an iron cannot function effectively in freezing conditions, the scene suggests a situation where warmth and resolution are absent. The juxtaposition of a tool meant to smooth fabric with a frozen environment implies that relationships or circumstances have 'frozen over,' becoming rigid and unyielding, rendering attempts at repair futile.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 124,
+    "generatedNote": "The cartoon employs the myth of the Lernaean Hydra to symbolize the resilience of terrorist networks like Al-Qaeda. Barack Obama is depicted as a warrior in an American flag loincloth, severing one head of the multi-headed green serpent representing Bin Laden. The caption 'One head down, probably many more to go' reinforces the metaphor that targeted assassinations are insufficient to defeat terrorism, implying the enemy regenerates and remains a threat despite military actions.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 125,
+    "generatedNote": "This political cartoon uses the visual metaphor of an arrow piercing a shoulder to represent 'verbal violence.' The arrow, labeled with the letters 'EL,' symbolizes words striking a vulnerable target, causing blood (damage). Juxtaposed with an angry, imposing figure, likely a caricature of a politician, the image suggests that verbal attacks are potent weapons capable of inflicting significant harm. It implies that language can be used as a weapon to hit someone where it hurts, equating spoken aggression with physical violence.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 126,
+    "generatedNote": "This political cartoon references Michelangelo's 'The Creation of Adam.' Uncle Sam, representing the US government, reaches down to touch a migrant worker from Mexico/Central America. The gesture mimics God giving life to Adam, suggesting that immigration reform grants migrants legal status or protection. It portrays the US as a benevolent power capable of transforming a migrant's precarious existence into a secure one through policy action.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 127,
+    "generatedNote": "The image depicts a colossal hammer looming over three men in suits, with one lying prone on the ground near the tool's head. This visual metaphor suggests overwhelming force or a crushing blow inflicted upon an individual within a corporate setting. The standing figures represent bystanders or those wielding power, while the fallen man signifies the victim of this disproportionate impact. It highlights themes of workplace violence, unchecked authority, or the devastating consequences of heavy-handed actions in professional environments.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 128,
+    "generatedNote": "The open book's pages transform into birds and clouds, merging with the sea horizon. This visual metaphor suggests that knowledge and stories transcend physical boundaries, taking flight like dreams to expand one's horizons. It implies that reading unlocks a vast, boundless world of imagination and discovery.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 129,
+    "generatedNote": "This illustration personifies a rubber stamp as a sentient being lying on the floor with human limbs, holding a document. A man sits at a desk drinking wine in the background. The visual metaphor suggests that stamps are hardworking tools of bureaucracy, perhaps exhausted after their task, or simply elevates a mundane office object to human status to highlight its role in administrative processes. It contrasts the 'living' stamp with the passive observer.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 130,
+    "generatedNote": "The cartoon depicts a blindfolded man in a suit balancing precariously on the edge of a large pipe marked with an American flag. The visual metaphor suggests a leader or entity proceeding without vision or foresight into a dangerous situation, likely critiquing US policy or influence as reckless and ill-advised. The blindfold symbolizes ignorance or willful blindness to the risks involved in the precarious path being taken.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 131,
+    "generatedNote": "The artwork juxtaposes Christian (cross) and Islamic (crescent moon) symbols in a window frame against two figures embracing. This visual metaphor contrasts religious identity with human connection, addressing the theme of 'Fear of Islam' by suggesting that despite societal prejudice or fear regarding Islam, there remains a fundamental human need for intimacy, understanding, and coexistence.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 132,
+    "generatedNote": "The image features a white van with a medical cross made of dollar bills and a central dollar sign, labeled 'La nueva salud' (The new health). This metaphor critiques the commodification of healthcare, suggesting that health services are becoming financial products rather than public welfare. In the context of Argentina's economic struggles in 2013, it highlights the shift towards profit-driven medicine where money supersedes patient care.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 133,
+    "generatedNote": "The cartoon depicts Bin Laden standing on a book (likely the Quran) holding a lit matchstick next to a row of others. The visual metaphor suggests he is 'lighting the fire' of terrorism and conflict, using religion as a foundation. The lined-up matches represent the spread of violence or the victims caught in the blaze.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 134,
+    "generatedNote": "This artwork merges a vintage suitcase with a small rowboat to symbolize the journey of immigration. The suitcase represents leaving home and carrying one's belongings, while the boat on its surface—rendered with water-like ripples—evokes the dangerous sea crossings often associated with migration routes like the Mediterranean. The tag explicitly labels the piece \"IMMIGRATION,\" highlighting that the act of moving involves both packing up one's life and navigating treacherous waters to reach a new destination.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 135,
+    "generatedNote": "The image depicts a human hand painted with zebra stripes to resemble an animal's head and neck. This visual pun plays on the idiom 'give a hand,' which means to help or support. By transforming a human hand into a zebra, the ad directly links the act of helping (giving a hand) with supporting wildlife conservation, urging viewers to take action for endangered species.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 138,
+    "generatedNote": "This illustration depicts humanoid figures bent over on an assembly line, resembling mechanical cogs rather than people. The visual metaphor critiques corporate culture in the tech industry, suggesting that employees are dehumanized, treated as mere parts of a machine, and subjected to repetitive work environments.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 139,
+    "generatedNote": "The image portrays a stark urban tableau where a victim lies in a pool of blood, juxtaposed with a surreal blue spill. Bystanders stand indifferently, highlighting themes of apathy and desensitization to violence in modern society. The visual metaphor contrasts the visceral reality of death (red) with the cold, perhaps artificial or indifferent atmosphere (blue), suggesting how tragedy is often met with numbness rather than action.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 140,
+    "generatedNote": "A woman cuts a large US dollar bill hanging on a clothesline, revealing military equipment like rifles and helmets underneath. This visual metaphor suggests that financial resources are directly funding war or violence. It critiques the hidden costs of conflict, implying that money is the fuel for military machinery, turning economic value into instruments of destruction.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 141,
+    "generatedNote": "The replacement of a human face with a QR code metaphorically suggests that modern identity is defined by data rather than humanity. It critiques how individuals are reduced to scannable digital footprints, turning people into commodities for surveillance and contactless transactions, effectively erasing personal privacy in favor of algorithmic recognition.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 142,
+    "generatedNote": "Failed after 3 attempts: Expecting value: line 1 column 1 (char 0)",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 144,
+    "generatedNote": "The artwork 'Poland/Money' depicts a steam train pushing a massive roll of US currency, symbolizing the heavy burden of debt or foreign capital. The looming giant banknote and crushed money rolls in the foreground suggest the destructive impact of financial systems, potentially alluding to war or waste. The imagery critiques how economic forces can feel like an industrial weight, crushing smaller values or necessitating immense effort to move.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 145,
+    "generatedNote": "The infinity loop represents the cyclical nature of political history and revolutions. A large, uniform group marches along the path, symbolizing the masses or established order, while a lone figure with a red flag stands at the central junction. This suggests that revolutionary change is often trapped in an endless cycle, where new regimes simply replace old ones without breaking the fundamental loop of power dynamics.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 146,
+    "generatedNote": "The artwork depicts two birdcages formed by a single, continuous wire structure that loops and intertwines between them. Despite the title 'Liberté' (Freedom), the imagery suggests confinement. The metaphor implies freedom and imprisonment are inextricably linked, or that liberties are bound by shared constraints. This visual pun on a single line forming two cages suggests true freedom cannot exist in isolation but is defined by our connections to one another.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 147,
+    "generatedNote": "The image metaphorically fuses nature with music, depicting elephants adorned with brass instruments and an antelope bearing a lyre. This surreal composition suggests that the natural world is inherently musical, transforming animal existence into a grand symphony. The scattered instruments and sound-wave-like clouds reinforce the idea that life itself is a harmonious performance resonating through the cosmos.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 148,
+    "generatedNote": "The image replaces corn kernels with gold coins bearing barcodes. This metaphor elevates the crop to a precious commodity, suggesting high economic value or a 'golden harvest.' The barcodes imply industrial tracking and commodification, blending nature with finance. It likely comments on the commercialization of agriculture or the high market value of specific crops in modern industry.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 149,
+    "generatedNote": "The image depicts a surreal scene where figures with CCTV camera heads approach a subject with a television monitor for a head. This visual metaphor critiques pervasive surveillance and the loss of privacy in modern society. The replacement of human faces with monitoring technology suggests that individuals have become extensions of the state's watchful eye or passive screens, highlighting themes of control, observation, and the dehumanizing effects of technology on personal identity.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 150,
+    "generatedNote": "Failed after 3 attempts: \"The image juxtaposes a Western icon (Mickey Mouse) with a figure wrapped in a traditional Russian-style cocoon, sitting inside a bowl. The mouse holds a long stick while the cocoo",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 126,
+    "generatedNote": "This political cartoon employs the visual metaphor of Uncle Sam reaching down to offer a helping hand to a small migrant worker carrying a sack. The giant figure represents the US government's migration reform policies, depicted as a paternalistic gesture of aid or guidance. The stark size difference emphasizes the power imbalance between the nation and the individual, suggesting that migrants must reach up to be assisted by a distant authority. It highlights the top-down nature of immigration policy and the vulnerability of the migrant against state power.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 127,
+    "generatedNote": "The image presents a surreal allegory where a massive hammer looms over three men in suits, symbolizing overwhelming authority or bureaucratic oppression. The extreme scale difference between the tool and the humans suggests a narrative of powerlessness and the crushing weight of an impersonal system, with one figure lying defeated on the ground.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 128,
+    "generatedNote": "The open book's pages transform into flying ribbons and seagulls, symbolizing how reading liberates thought and allows ideas to take flight. Set against a vast ocean with a sailboat, this metaphor suggests that the 'Diary of discoveries' is an active force propelling the mind on a journey of exploration. The conch shells evoke themes of listening to nature and uncovering hidden truths through literature.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 129,
+    "generatedNote": "The image depicts a man at a desk using an oversized, golden stamp that features human legs and hands holding a document. The stamp emits smoke, suggesting heat or effort. This visual metaphor satirizes bureaucracy and administrative red tape, illustrating how official procedures can be cumbersome, impersonal, and overwhelming, reducing complex tasks to the absurdity of a giant, hot seal.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 130,
+    "generatedNote": "The cartoon depicts a blindfolded man balancing precariously on the edge of a large pipe, with an American flag visible at its base. This visual metaphor criticizes political blindness or reckless decision-making, suggesting that leaders are navigating a dangerous path without foresight and risking a catastrophic fall due to a lack of vision regarding the consequences of their actions.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 131,
+    "generatedNote": "The image depicts a Christian cross and an Islamic crescent moon intersecting within a window frame, set against a dark background. This visual metaphor represents the title 'Fear of Islam,' symbolizing the tension and conflict between Christianity and Islam in Norwegian society. The cross partially obscures the moon, suggesting the dominance of established religious structures or the anxiety surrounding the presence of Islam. Below, two figures appear to be sleeping or embracing, possibly representing the human element caught in this societal fear or seeking comfort amidst the tension.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 132,
+    "generatedNote": "The image depicts a white van resembling an ambulance, but its medical cross symbol is constructed from dollar bills. Titled 'La nueva salud' (The new health), this visual metaphor critiques the commodification of healthcare, suggesting that health services are being treated as a financial commodity or market-driven enterprise rather than a public necessity.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 133,
+    "generatedNote": "The cartoon depicts Osama bin Laden standing on a book, striking a match against another in a row of unlit matches. The visual metaphor equates Bin Laden's ideology (the book) with the act of arson. He is portrayed as the instigator who 'starts fire,' igniting conflict or war. The burning match features a flame resembling a skull, symbolizing death and the grim consequences of the violence he initiates. The row of matches implies that once ignited, widespread chaos or destruction will follow among the potential targets.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 134,
+    "generatedNote": "The image depicts a vintage suitcase floating on water, with a small rowboat resting on its lid. This surreal composition metaphorically transforms the luggage into a vessel for migration. The tag labeled \"IMMIGRATION\" explicitly connects the object to the theme, suggesting that the act of moving involves carrying one's life in a container that must itself navigate the perilous sea. It implies that migration is a journey where personal belongings and identity are inextricably linked to the difficult passage across water.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 135,
+    "generatedNote": "This advertisement employs a visual pun where a human hand is painted with black and white stripes to resemble a zebra's head. This imagery directly illustrates the slogan 'Give a hand to wildlife', playing on the idiom 'give a hand' meaning to help or assist. The metaphor connects the physical gesture of offering aid with the conservation cause, encouraging viewers to support wildlife protection efforts through a literal interpretation of the phrase.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 138,
+    "generatedNote": "The image depicts a factory assembly line processing figures that resemble rodents or small humans, likely representing programmers or workers within the tech industry. Titled 'PC teams', the visual metaphor suggests the industrialization of software development, where human effort is treated as mass-produced, interchangeable components on a conveyor belt. It critiques the dehumanizing nature of high-volume production in technology and the relentless pace of innovation.",
+    "confidenceScore": 0.92,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 139,
+    "generatedNote": "The image depicts a solitary figure lying prone on a dimly lit city street, surrounded by indifferent bystanders and looming skyscrapers. This visual metaphor illustrates urban alienation and social apathy. The cold, concrete environment contrasts with the human vulnerability of the fallen figure, while the observers' passive stance critiques the collective failure to intervene in moments of crisis within modern society.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 140,
+    "generatedNote": "The image depicts a woman cutting a massive one-dollar bill, causing military equipment like rifles and helmets to fall out from beneath it. This visual metaphor implies that money is the root cause of violence, suggesting that economic power fuels warfare.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 141,
+    "generatedNote": "The image depicts a man in a suit whose head is replaced by a QR code, serving as a visual metaphor for digital identity. This substitution suggests that human presence is increasingly mediated and encoded as data, where personal identity functions as a scannable product to be exchanged. The title 'Identidad' underscores the theme of self-definition within a technological framework.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 142,
+    "generatedNote": "Failed after 3 attempts: Expecting value: line 1 column 1 (char 0)",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 144,
+    "generatedNote": "The image portrays colossal rolled-up banknotes being pulled by tractors, establishing a visual metaphor where currency is depicted as an incredibly heavy, cumbersome burden. This suggests that money in the context of Poland (2012) represents a significant weight or difficulty to manage, implying that economic systems or financial obligations are labor-intensive and overwhelming.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 145,
+    "generatedNote": "The image depicts an infinity symbol formed by a road, metaphorically representing the cyclical and potentially endless nature of political revolutions. A large group of uniform figures marches along one loop, suggesting a collective movement, while a lone figure with a flag stands near the intersection. At the center, a signpost with diverging arrows points in multiple directions, symbolizing confusion, conflicting ideologies, or a lack of clear direction. The metaphor suggests that revolutions may be recurring cycles without a definitive resolution or clear path forward.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 146,
+    "generatedNote": "The artwork titled 'Liberté' uses a wireframe question mark arching over two birdcages to visualize freedom as an open inquiry and liberation. The cages symbolize confinement, while the flying bird within the upper loop of the question mark represents the act of breaking free. This metaphor suggests that freedom is both a question to be asked and a tangible escape from constraints, emphasizing autonomy over captivity.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 147,
+    "generatedNote": "The image employs a surreal metaphor where elephants are transformed into cosmic musicians with brass instruments, symbolizing their embodiment of wisdom and strength. This visualizes the text's concept that sound is a path to the cosmos, turning the natural world into a 'polyphonic oratorio.' The integration of musical elements into nature (plants as instruments) and animals suggests a harmonious unity where all creatures celebrate life through music. It implies a grand symphony orchestrated by powerful beings, elevating individual voices to a universal resonance of joy and exultation.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 148,
+    "generatedNote": "The image depicts a corn cob where each kernel features a barcode, merging organic agriculture with industrial design. This visual metaphor suggests that food is no longer just a natural resource but a standardized, branded product designed by corporations like Gentec Inc. It critiques the commodification of nature and the integration of technology into everyday sustenance, highlighting themes of mass production and consumerism within 'food design'.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 149,
+    "generatedNote": "The image portrays a dystopian scenario of surveillance and media saturation. Three figures with security camera heads, dressed in black coats, represent an omnipresent technological gaze or state apparatus observing the world. They face a seated individual whose head is a television screen, symbolizing the reduction of human identity to mere information consumption or broadcast. This visual metaphor critiques how technology replaces humanity, suggesting a future where humans are monitored by machines and defined by their screens, reflecting themes of the 'end of man' and total surveillance.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 150,
+    "generatedNote": "The image depicts Mickey Mouse forcefully pushing a long rod into the mouth of a woman dressed as a matryoshka doll. This visual metaphor likely critiques Western cultural imperialism, where Mickey Mouse represents American influence and the matryoshka doll symbolizes Russian identity. The action suggests the aggressive imposition or forced consumption of foreign culture and media upon Russia, particularly relevant in the context of 2014 geopolitical tensions.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 155,
+    "generatedNote": "The image portrays Prince William carrying Kate Middleton towards an open birdcage. This visual metaphor critiques the royal wedding, suggesting that marrying into the monarchy is akin to placing a woman in a 'golden cage.' The imagery symbolizes confinement, restricted personal freedom, and the potential objectification of the bride within the rigid institution of royalty.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 181,
+    "generatedNote": "This political cartoon depicts a boat race representing competing ideologies in Ukraine. The top boat features figures with animal heads, symbolizing irrationality or aggressive nationalism. The middle-left boat has lightbulb-headed rowers, representing idealism and innovation. The bottom boat features cabbage-headed rowers, grounding the metaphor in the nation's agricultural identity. The visual metaphor critiques the absurdity of political competition, contrasting these distinct, often surreal approaches to governance and society.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 196,
+    "generatedNote": "The image juxtaposes a silhouette of an American cowboy against the backdrop of the Chinese national flag. This visual metaphor represents the shifting global economic landscape described in the accompanying text: the decline of the United States (symbolized by the lone, traditional cowboy figure) contrasted with the rising dominance of China (represented by the expansive red flag filling the sky). The composition suggests a transition of power or influence from the West to the East.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 202,
+    "generatedNote": "This artwork merges Edvard Munch’s 'The Scream' with Marilyn Monroe blowing up her dress from 'Some Like It Hot'. The visual metaphor juxtaposes existential angst and horror with Hollywood glamour. By placing the screaming figure next to the iconic fashion moment, it creates a surreal commentary on pop culture icons, suggesting that high art reacts to or is defined by celebrity moments.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 226,
+    "generatedNote": "The image portrays a group of people standing behind vertical black bars that form a barcode, with numbers at the bottom. This visual metaphor suggests the commodification of humanity, where individuals are treated as products or data points in a consumerist society. The barcode acts as a cage, symbolizing surveillance, control, and the dehumanizing effects of capitalism, reducing people to items to be scanned and categorized.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 229,
+    "generatedNote": "The image juxtaposes a snail with a clock face, creating a visual metaphor for slowness and patience amidst the relentless passage of time. The snail's deliberate movement on the fragmented clock suggests a desire to decelerate life's pace or find value in a slower, more contemplative existence.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 235,
+    "generatedNote": "The artwork personifies salt and pepper shakers as figures engaged in a violent brawl on a dining table. Using cutlery as weapons and plates as shields, the anthropomorphized condiments suggest domestic conflict or chaos within a social setting. The metaphor transforms mundane dining objects into characters representing interpersonal strife or the 'spicy' nature of relationships.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 236,
+    "generatedNote": "This artwork titled 'Beer' by Nikola Hendrickx presents a stark visual metaphor linking alcohol consumption to suicide. A bottle opener hangs from a rope resembling a noose, positioned directly above a beer bottle wrapped in a bandage. The imagery suggests that the act of drinking beer leads to self-harm or death, using the common tool for opening bottles as an instrument of hanging. The dark background emphasizes the somber tone, transforming a mundane object into a symbol of tragedy and the lethal consequences of alcohol abuse.",
+    "confidenceScore": 0.98,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 243,
+    "generatedNote": "The image shows Death standing next to a car crashed into a tree, while the driver inside calmly reads a book. This metaphor illustrates the danger of distraction—reading while driving—which leads to fatal accidents. It suggests that people can be so engrossed in trivial activities that they ignore immediate danger, remaining oblivious until death arrives.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 245,
+    "generatedNote": "Two hands peel a globe-like sphere, revealing a brown interior beneath a greenish outer layer. This visual metaphor suggests stripping away the Earth's surface—perhaps its environment or political veneer—to expose the reality underneath. It implies that what we see is just a thin skin covering something else, possibly hinting at environmental fragility or hidden truths about our planet's condition.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 246,
+    "generatedNote": "The image depicts Joseph Stalin wearing a red ushanka hat adorned with the Soviet hammer and sickle emblem. This visual metaphor juxtaposes his stern military persona with the symbols of the state he led. By placing the iconic communist cap directly on his head, the artwork suggests that Stalin is inextricably bound to, or perhaps even defined by, the ideology and political machinery of the Soviet Union, presenting him as a living embodiment of the regime's power and authority.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 247,
+    "generatedNote": "The cartoon depicts a man riding large scissors that are cutting a document labeled 'Law on Pensions' (in Russian). This visual metaphor represents the government's decision to abolish or drastically reduce pension benefits. The figure using the scissors symbolizes political control over the legislation, while the cutting action signifies the severance of existing pension rights or funding.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 248,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 249,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 251,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 252,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 253,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 254,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 255,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 257,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 259,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 260,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 261,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 262,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 263,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 264,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "error",
+    "imageId": 270,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:9b",
+    "contextWindow": 32768
+  },
+  {
+    "status": "success",
+    "imageId": 155,
+    "generatedNote": "The cartoon depicts Prince Charles carrying Princess Diana into a large golden birdcage. This visual metaphor suggests that marriage to royalty acts as a form of imprisonment. The 'golden' cage implies that while the situation may appear prestigious or desirable, it ultimately results in confinement and loss of freedom. It critiques the institution of royal marriage, implying that entering this union leads to being trapped rather than celebrated.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 181,
+    "generatedNote": "The image depicts a chaotic water race involving diverse vessels, serving as a visual metaphor for competition among conflicting groups or ideologies. The scene features traditional rowers, uniformed crews with yellow helmets, animal-drawn boats, and a boat filled with cabbage heads—a reference to Ukrainian folklore traditions like Kupala Night. This juxtaposition suggests a struggle where cultural heritage and organized political forces are vying for dominance, highlighting the complexity of societal competition in Ukraine.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 196,
+    "generatedNote": "The image depicts a cowboy silhouette against the backdrop of the Chinese flag, creating a visual metaphor for the shifting global balance of power. As explained in the context, the cowboy represents the United States, while the flag symbolizes China. The composition illustrates the decline of the US economy contrasted with China's rise. The vast red background dominates the scene, emphasizing China's overwhelming growth and influence, whereas the solitary figure suggests the isolation or diminishing relevance of the American West.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 202,
+    "generatedNote": "This artwork juxtaposes Marilyn Monroe with Edvard Munch's 'The Scream,' creating a visual metaphor for the anxiety inherent in fame and celebrity culture. By placing the iconic figure of Hollywood glamour against the backdrop of existential dread, the image suggests that the pressure of public scrutiny and the burden of maintaining an image can induce overwhelming emotional turmoil comparable to universal human fear. It implies that even the most glamorous personas are subject to the same internal screaming as the anonymous sufferer in Munch's original work.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 226,
+    "generatedNote": "The image depicts a group of people standing behind vertical lines that form a barcode pattern, with numerical digits at the bottom. This visual metaphor equates the rigid structure of a commercial barcode (used for inventory and identification) with prison bars. It suggests that individuals are being reduced to mere data points or commodities, stripped of their humanity and confined within a system of control or categorization. The juxtaposition implies a loss of freedom where people are 'scanned' rather than seen as human beings.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 229,
+    "generatedNote": "The image depicts a snail consuming a broken clock face, symbolizing a rejection of rigid timekeeping and structured schedules. Combined with the title 'I want a spontaneous life,' this metaphor suggests embracing an organic, unhurried existence where time is not a master to be conquered or measured, but rather something to be lived freely. The snail's slow pace contrasts with the clock's urgency, advocating for a life defined by spontaneity and natural flow rather than strict chronology.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 235,
+    "generatedNote": "This artwork personifies salt and pepper shakers as human figures at a dining table, creating a visual metaphor for domestic conflict or violence. On the left, a pepper shaker brandishes a large knife aggressively, while a central figure interacts with a tipped-over plate, suggesting chaos. The calm shakers on the right provide a contrast, emphasizing the tension. The metaphor transforms mundane kitchen objects into actors in a dramatic narrative, likely exploring themes of aggression, the 'cutting' of ties, or the unpredictable nature of household dynamics through anthropomorphism.",
+    "confidenceScore": 0.9,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 236,
+    "generatedNote": "This visual metaphor juxtaposes a bottle opener fashioned as a noose with a beer bottle wrapped in tape like a shackle. It suggests that alcohol consumption acts as a binding force, silencing individuals and imposing restriction. The imagery transforms mundane tools into symbols of danger and confinement, implying that the act of drinking can trap or mute its consumers.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 243,
+    "generatedNote": "The cartoon depicts the Grim Reaper standing beside a wrecked car with a driver inside, suggesting death has arrived via an accident. This visual metaphor personifies mortality as an inevitable force that can strike unexpectedly through mundane activities like driving. It serves to illustrate the concept of 'death by accident,' highlighting the sudden and often uncontrollable nature of fatal vehicular incidents. The juxtaposition of the skeletal figure with the damaged vehicle reinforces the idea that death is a random visitor that can claim life in various forms, including traffic accidents.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 245,
+    "generatedNote": "The image depicts hands peeling an apple, separating its green skin from the red flesh. This imagery serves as a metaphor for stripping away superficial layers or appearances to reveal the core truth or reality hidden beneath. It implies a process of uncovering where the exterior is removed to expose what lies within.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 246,
+    "generatedNote": "The image depicts Stalin wearing a red fez adorned with the hammer and sickle. This visual metaphor suggests he is 'wearing' the symbols of Soviet power like a crown or mask, implying a constructed identity rather than organic leadership. The dark circles around his eyes reinforce this idea, suggesting a hidden, perhaps sinister, nature beneath the public facade.",
+    "confidenceScore": 0.85,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "success",
+    "imageId": 247,
+    "generatedNote": "The image depicts a political cartoon where a man balances precariously on the blades of giant scissors positioned over a document labeled 'Budget Law.' This visual metaphor illustrates the dangerous and unstable nature of budget cuts or fiscal austerity. The figure's precarious position suggests that managing finances through reduction is a high-risk endeavor, balancing on a razor's edge where a slight misstep could lead to economic collapse. It implies that the power to cut spending comes with significant instability and potential for failure.",
+    "confidenceScore": 0.95,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 248,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 249,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 251,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 252,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 253,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 254,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 255,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 257,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 259,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 260,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 261,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 262,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 263,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 264,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
+  },
+  {
+    "status": "error",
+    "imageId": 270,
+    "generatedNote": "Image file not found locally.",
+    "confidenceScore": 0.0,
+    "version": "qwen3.5:4b",
+    "contextWindow": 8192
   }
 ]

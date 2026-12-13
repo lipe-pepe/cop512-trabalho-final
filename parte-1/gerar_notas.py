@@ -23,8 +23,8 @@ import ollama
 from jsonschema import validate
 
 HERE = Path(__file__).resolve().parent
-DATA_JSON_PATH = HERE.parent / "data.json"
-IMAGES_DIR = HERE / "images"
+DATA_JSON_PATH = HERE.parent / "data" / "data.json"
+IMAGES_DIR = HERE.parent / "data" / "images"
 OUTPUT_PATH = HERE / "resultados_qwen_notes.json"
 SEED = 795452
 

@@ -151,9 +151,8 @@ que não serviram para ajustar o prompt, os valores são um pouco piores: 8,5 / 
 - **Ajuste assistido por IA:** a leitura que orientou a v2 e a v3 foi feita com o Claude. As notas
   humanas só entraram na conferência final.
 
-## Próximos passos
+## Depois do ajuste
 
-1. Rodar o Gemma 3 com a v3 e comparar com o Llama, usando os mesmos 13 pares, para escolher o
-   juiz principal.
-2. Validar o juiz escolhido em pares novos, fora dos 34 do piloto. A partir daí, o prompt não
-   muda mais.
+- O Gemma 3 12B foi rodado com a v3 nos mesmos pares e comparado com o Llama. O Llama ficou mais
+  perto das notas humanas e é o juiz principal. A comparação está no [README](README.md#os-juízes).
+- Não houve validação com pares novos: a avaliação humana ficou restrita a estes 13 pares.

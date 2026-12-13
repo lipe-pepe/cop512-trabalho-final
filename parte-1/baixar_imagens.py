@@ -1,4 +1,4 @@
-"""Baixa as imagens do VisMet listadas em data.json para parte-1/images."""
+"""Baixa as imagens do VisMet listadas em data.json para a pasta data/images/ na raiz do projeto."""
 import json
 import re
 import time
@@ -7,7 +7,8 @@ import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-IMAGES = HERE / "images"
+DATA = HERE.parent / "data"
+IMAGES = DATA / "images"
 
 
 def get(url):
@@ -17,7 +18,7 @@ def get(url):
 
 IMAGES.mkdir(exist_ok=True)
 failures = []
-for item in json.loads((HERE.parent / "data.json").read_text(encoding="utf-8")):
+for item in json.loads((DATA / "data.json").read_text(encoding="utf-8")):
     dest = IMAGES / Path(item["image_filename"]).name
     if dest.exists():
         continue

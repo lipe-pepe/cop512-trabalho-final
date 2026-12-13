@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-DATA_PATH = HERE.parent / "data.json"
+DATA_PATH = HERE.parent / "data" / "data.json"
 NOTES_PATH = HERE.parent / "parte-1" / "resultados_qwen_notes.json"
 JUDGE_PATH = HERE.parent / "parte-2" / "resultados_juiz.json"
 REVIEW_PATH = HERE / "referencias_para_revisar.csv"

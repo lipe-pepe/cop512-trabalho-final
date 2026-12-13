@@ -2,18 +2,21 @@
 
 Nesta etapa, dois modelos de visão e linguagem (VLMs) recebem imagens do acervo
 [VisMet](http://www.vismet.org/VisMet/) e escrevem uma nota explicando a metáfora visual de cada
-uma. Na etapa seguinte, um modelo juiz compara essas notas com as dos anotadores humanos. O
-contexto geral e as decisões do estudo estão em [PROJETO.md](../PROJETO.md).
+uma. Na etapa seguinte, um modelo juiz compara essas notas com as dos anotadores humanos. A
+visão geral do projeto está em [PROJETO.md](../PROJETO.md).
 
 ## Arquivos
 
 | Arquivo | Conteúdo |
 |---|---|
 | `SemioticsUnderstadingBenchmark.ipynb` | Notebook original, feito para o Google Colab. |
-| `baixar_imagens.py` | Baixa as imagens do site do VisMet para `images/`. |
+| `baixar_imagens.py` | Baixa as imagens do site do VisMet para `../data/images/`. |
 | `gerar_notas.py` | Versão local do notebook: gera as notas com os dois modelos. |
-| `images/` | 350 das 353 imagens listadas em `../data.json`. |
+| `response_schema.json` | Formato das respostas definido no início do projeto. O schema usado de fato está em `gerar_notas.py`, que acrescenta o campo `version`. |
 | `resultados_qwen_notes.json` | Notas geradas. É criado na primeira execução de `gerar_notas.py`. |
+
+Os dados de entrada ficam em `../data/`: `data.json` lista as 353 imagens do VisMet com as notas humanas,
+e `images/` tem 350 delas.
 
 As imagens 169, 170 e 171 não estão mais disponíveis no site. Nenhuma delas tem nota humana,
 portanto a comparação não é afetada.
@@ -73,11 +76,23 @@ falharem, o item é salvo com `status: "error"`.
 | Campo | Significado |
 |---|---|
 | `status` | `success` ou `error`. |
-| `imageId` | ID da imagem em `data.json`. |
+| `imageId` | ID da imagem em `../data/data.json`. |
 | `generatedNote` | Interpretação gerada ou, em caso de erro, a mensagem de falha. |
 | `confidenceScore` | Confiança declarada pelo próprio modelo, de 0 a 1. |
 | `version` | Modelo usado. |
 | `contextWindow` | Janela de contexto usada. |
+
+## Situação
+
+Por falta de tempo, não foram geradas respostas para todas as 199 imagens com nota humana:
+
+| Modelo | Respostas válidas | Com erro |
+|---|---|---|
+| `qwen3.5:9b` | 113 | 15 |
+| `qwen3.5:4b` | 105 | 23 |
+
+**105 imagens têm resposta válida dos dois modelos**, e só elas entram nas análises. O arquivo também
+tem respostas para imagens sem nota humana, geradas com `--todas`, que não são usadas.
 
 ## Diferenças em relação ao notebook
 
